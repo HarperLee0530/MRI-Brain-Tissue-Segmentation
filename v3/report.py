@@ -1,5 +1,6 @@
-﻿"""Generate measured V3 comparisons and figures from accepted saved outputs."""
+"""Generate measured V3 comparisons and figures from accepted saved outputs."""
 import argparse
+import ast
 from pathlib import Path
 
 import matplotlib
@@ -54,15 +55,13 @@ def figures(out, records, source, manifest):
     reject = [f"reject_{x:g}" for x in manifest["config"]["rejection"]]
     bars(out, clean, ["F0","selected",*reject,"selected_reject"], "Other-to-tissue false-positive rate",
          "other_fp", ("background_false_positive_rate",))
-    curve = records[records.method.isin(["F0","selected","selected_reject","dummy"])]
+    labels = {"F0": "Frozen V2 KNN", "selected": "V3 core KNN", "dummy": "Training majority"}
+    curve = records[records.method.isin(labels)]
     fig, ax = plt.subplots(figsize=(7,4))
-    for name, group in curve.groupby("method"):
-        if name=="selected_reject" and np.array_equal(
-            group.sort_values(["subject","noise"]).macro_f1,
-            curve[curve.method=="selected"].sort_values(["subject","noise"]).macro_f1):
-            continue
+    for name in labels:
+        group = curve[curve.method==name]
         stats = group.groupby("noise").macro_f1.agg(["mean","std"])
-        ax.errorbar(stats.index*100,stats["mean"],yerr=stats["std"],marker="o",capsize=3,label=name)
+        ax.errorbar(stats.index*100,stats["mean"],yerr=stats["std"],marker="o",capsize=3,label=labels[name])
     ax.set(xlabel="Synthetic Gaussian noise (%)", ylabel="Corrected Macro-F1 (mean +/- SD)",
            xticks=[0,3,5], ylim=(0,1))
     ax.legend()
@@ -100,9 +99,11 @@ def analyze(out, source):
     report_metrics = METRICS + [f"{t}_{m}" for t in TISSUES for m in ["precision","recall"]]
     fields = ["missed_tissue_rate", "predict_seconds","train_seconds", "active_feature_bytes",
               "model_training_matrix_bytes","spatial_distance_share"]
-    frame["missed_tissue_rate"] = frame.confusion_matrix_4.map(
-        lambda x: np.asarray(__import__("ast").literal_eval(x))[1:,0].sum() /
-                  np.asarray(__import__("ast").literal_eval(x))[1:,:].sum())
+    def missed_rate(value):
+        matrix = np.asarray(ast.literal_eval(value))
+        return matrix[1:,0].sum() / matrix[1:,:].sum()
+
+    frame["missed_tissue_rate"] = frame.confusion_matrix_4.map(missed_rate)
     frame.groupby(["method","noise"])[report_metrics+fields].agg(["mean","std","count"]).to_csv(out/"summary.csv")
     frame.groupby(["method","noise","fold"])[report_metrics+fields].mean().to_csv(out/"per_fold.csv")
     f0 = clean[clean.method=="F0"].set_index("subject").sort_index()
@@ -126,11 +127,22 @@ def analyze(out, source):
         fold, name = path.stem.split("_",1)
         for sid, n in meta["sample_counts"].items():
             sample_rows.append(dict(fold=int(fold[1:]), method=name, subject=sid, CSF=n[1],GM=n[2],WM=n[3],total=sum(n)))
-    pd.DataFrame(sample_rows).to_csv(out/"training_samples.csv",index=False)
+    training = pd.DataFrame(sample_rows)
+    reference = training[training.method=="F0"].set_index(["fold","subject"])["total"]
+    observed = training.set_index(["fold","subject"])
+    assert np.array_equal(observed["total"].to_numpy(), reference.reindex(observed.index).to_numpy())
+    for audit in manifest["v2_sampling_audit"]:
+        expected = audit["counts"][1:]
+        counts = training[(training.method=="F0") & (training.fold==audit["fold"])][TISSUES].sum().tolist()
+        assert counts==expected, (audit["fold"], counts, expected)
+    training.to_csv(out/"training_samples.csv",index=False)
     sid, k = figures(out, frame, source, manifest)
     def metric_row(name, df):
         return f"| {name} | " + " | ".join(f"{df[f].mean():.4f}" for f in METRICS[:-1]) + \
             f" | {df[METRICS[-1]].mean():.4%} |"
+    arch = pd.read_csv(ROOT/"results/v2/experiments/full"/manifest["config"]["v2_run"]/"tables/per_subject.csv")
+    archived_kmeans = arch[(arch.phase=="selected") & (arch.algorithm=="KMeans") & (arch.noise==0)]
+    assert len(archived_kmeans)==accepted["subjects"]
     ci = intervals[(intervals.method=="selected") & (intervals.metric=="macro_f1")].iloc[0]
     fp = rejected.background_false_positive_rate.mean()-selected.background_false_positive_rate.mean()
     lines = [
@@ -146,6 +158,7 @@ def analyze(out, source):
         metric_row("V3 core nested selection", selected),
         metric_row("V3 optional nested rejection", rejected),
         metric_row("Training majority in the same mask", clean[clean.method=="dummy"]),
+        metric_row("Archived V2 K-Means", archived_kmeans),
         "",
         f"The V3 core change was **{ci['mean']:+.4f}** Macro-F1 with a descriptive paired bootstrap "
         f"95% interval [{ci['low']:+.4f}, {ci['high']:+.4f}]. CSF F1 changed "
@@ -167,7 +180,7 @@ def analyze(out, source):
         "",
         "## Fold selections and training exposure",
         "",
-        "| Fold | V2 actual counts CSF / GM / WM | CSF share | Sampling winner | Spatial winner | Fusion winner | Final | CSF target | Spatial lambda | Rejection threshold |",
+        "| Fold | V2 actual counts CSF / GM / WM | CSF share | Sampling winner | Spatial winner | Fusion winner | Final (local; normalization) | CSF target | Spatial lambda | Rejection threshold |",
         "|---|---|---:|---|---|---|---|---:|---:|---:|",
     ]
     for audit in manifest["v2_sampling_audit"]:
@@ -177,14 +190,52 @@ def analyze(out, source):
         spec = plan["specs"][info["selected"]]
         counts = " / ".join(map(str,audit["counts"][1:]))
         a,b,c = [info["winners"][i] for i in ("sampling","spatial","fusion")]
+        local = "+".join(spec["local"]) or "none"
         lines.append(f"| {f} | {counts} | {audit['csf_share']:.2%} | {a} | {b} | {c} | "
-                     f"{info['selected']} | {spec['csf']} | {spec['spatial']} | {info['threshold']} |")
+                     f"{info['selected']} ({local}; {spec['normalization']}) | "
+                     f"{spec['csf']} | {spec['spatial']} | {info['threshold']} |")
+    lines += ["", "## Effects and trade-offs", "",
+              "All candidates used their reference fold and subject's exact F0 supervised sample count.",
+              "", "| Family | Highest descriptive outer mean | Delta Macro-F1 vs reference | Delta CSF F1 | CSF precision / recall |",
+              "|---|---|---:|---:|---:|"]
+    family_names = {
+        "Sampling": ["F0",*[f"csf_{x:g}" for x in manifest["config"]["sampling"]]],
+        "Axis scaling": ["F0",*[f"lambda_{x:g}" for x in manifest["config"]["spatial"] if x != 1]],
+        "Feature fusion": ["F0","F1","F2","F3","F4","F5"],
+        "Optional rejection": ["selected",*[f"reject_{x:g}" for x in manifest["config"]["rejection"]]],
+    }
+    for family, options in family_names.items():
+        winner = max(options, key=lambda n: clean[clean.method==n].macro_f1.mean())
+        group = clean[clean.method==winner]
+        base = selected if family=="Optional rejection" else f0
+        diff = group.macro_f1.mean()-base.macro_f1.mean()
+        csf = group.CSF_f1.mean()-base.CSF_f1.mean()
+        lines.append(f"| {family} | {winner} | {diff:+.4f} | {csf:+.4f} | "
+                     f"{group.CSF_precision.mean():.4f} / {group.CSF_recall.mean():.4f} |")
+    over = clean[clean.method=="csf_0.15"]
+    strict = clean[clean.method=="reject_0.8"]
+    lines += ["", "These comparisons summarize the prespecified sweeps. The outer means did not set any fold's configuration. "
+              "Rejection rows are relative to the no-rejection V3 core in this table.", "",
+              f"The 15% CSF target increased mean CSF recall from {f0.CSF_recall.mean():.4f} to "
+              f"{over.CSF_recall.mean():.4f}, while precision fell from {f0.CSF_precision.mean():.4f} "
+              f"to {over.CSF_precision.mean():.4f}. Each tested target lowered Macro-F1 relative to F0. "
+              f"Threshold 0.8 reduced Other FP to {strict.background_false_positive_rate.mean():.4%}, "
+              f"but CSF recall fell to {strict.CSF_recall.mean():.4f} and Macro-F1 to {strict.macro_f1.mean():.4f}.", ""]
+    lines += ["## Distance and resource diagnostics", "",
+              "| Condition | Spatial share of expected squared distance | Active feature buffer MiB | Prediction seconds / volume |",
+              "|---|---:|---:|---:|"]
+    for name in ["lambda_0","lambda_0.25","lambda_0.5","F0","lambda_2","F4","F5","selected"]:
+        group = clean[clean.method==name]
+        lines.append(f"| {name} | {group.spatial_distance_share.mean():.2%} | "
+                     f"{group.active_feature_bytes.mean()/2**20:.2f} | {group.predict_seconds.mean():.2f} |")
     lines += ["", "## Controlled noise experiment", "",
               "| Method | 0% | 3% | 5% | 0% to 5% drop |", "|---|---:|---:|---:|---:|"]
     for name in ["F0","selected","selected_reject","dummy"]:
         avg = frame[frame.method==name].groupby("noise").macro_f1.mean()
         lines.append(f"| {name} | {avg[0]:.4f} | {avg[.03]:.4f} | {avg[.05]:.4f} | {avg[0]-avg[.05]:+.4f} |")
     rel = "../"+out.relative_to(ROOT).as_posix()
+    lines += ["", f"![Noise comparison]({rel}/figures/noise.png)", "",
+              "The optional rejection scores appear in the table. The chart focuses on the core model, V2 and the majority reference."]
     links = [f"[{name}]({rel}/{name})" for name in ["manifest.json","acceptance.json","per_subject.csv",
              "summary.csv","paired.csv","selected_subject_deltas.csv","training_samples.csv"]]
     lines += ["", "## Interpretation and reproducibility", "",
@@ -212,4 +263,3 @@ if __name__ == "__main__":
     p.add_argument("--data-project", required=True, type=lambda x: Path(x).resolve())
     a = p.parse_args()
     analyze(a.run, a.data_project)
-

@@ -1,0 +1,9 @@
+{
+  "mode": "full",
+  "records": 580,
+  "subjects": 20,
+  "coverage": "passed",
+  "split": "passed",
+  "prediction_rescore": "passed",
+  "frozen_V2": "exact confusion match"
+}

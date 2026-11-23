@@ -59,6 +59,23 @@ The nested-selected KNN improved corrected Macro-F1 by **0.1264 (28.0% relative)
 
 The formal V2 run contains 420 independent ablation records, 480 A/B/C/D noise records and 120 nested-selection records. The saved acceptance log reports 30 passing tests. The repository retains aggregate plots; subject images, tissue label maps and prediction slices require IBSR permission for publication. Locally generated segmentation figures use Other `#000000`, CSF `#4FC3F7`, GM `#F5B7B1`, and WM `#F7DC6F`.
 
+## V3: course-aligned experiments
+
+V3 examines exact-budget CSF-aware sampling, scaling the coordinate axes after standardization, and combining spatial and local intensity features. It retains historical K-Means and A/B/C/D controls and adds a training-majority reference inside the same MRI mask.
+
+| Clean condition | CSF F1 | GM F1 | WM F1 | Macro-F1 | Other FP |
+|---|---:|---:|---:|---:|---:|
+| Frozen V2 selected KNN | 0.4478 | 0.6422 | 0.6450 | 0.5784 | 5.8686% |
+| V3 nested-selected core KNN | 0.5042 | 0.6371 | 0.6972 | 0.6128 | 5.8686% |
+| V3 with optional nested rejection | 0.5105 | 0.6354 | 0.6918 | 0.6126 | 5.8025% |
+| Training majority | 0.0000 | 0.5823 | 0.0000 | 0.1941 | 5.8686% |
+
+The paired core change in Macro-F1 was **+0.0345**, with a descriptive 95% bootstrap interval of [+0.0128, +0.0540]. The fold-specific F0 models exactly reproduced the saved V2 confusion matrices. Other false positives remain fixed for the three-class core because it uses the same mask. The optional threshold can reduce them, with trade-offs reported per tissue.
+
+The selection rule uses training-only inner validation. Outer comparisons describe the preset candidates. V3 was motivated by V2 results on the same cohort, so independent validation is still needed.
+
+[V3 results](reports/V3_RESULTS.md) ? [Course slide mapping](reports/V3_LECTURE_ALIGNMENT.md) ? [Protocol and reproduction](reports/V3_METHODOLOGY.md) ? [Changelog](reports/V3_CHANGELOG.md)
+
 ## Reproduce the study
 
 The repository preserves the checksum-verified pre-V2 source snapshot at `v1.0` and the V2 publication at `v2.0`. For environment setup, authorized dataset preparation and experiment commands, see the [reproduction guide](README_RUN.md). The [V2 run manifest](results/v2/experiments/full/36f4c55febf9/manifest.json), [formal acceptance record](results/v2/experiments/full/36f4c55febf9/final_acceptance.json) and [per-subject results](results/v2/experiments/full/36f4c55febf9/tables/per_subject.csv) support score and split auditing.

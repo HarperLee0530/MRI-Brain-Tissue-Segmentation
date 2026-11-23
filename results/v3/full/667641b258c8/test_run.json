@@ -1,0 +1,7 @@
+{
+  "suite": "pytest -q -p no:cacheprovider",
+  "passed": 34,
+  "elapsed_seconds": 8.78,
+  "data": "verified local IBSR project",
+  "notes": "The complete suite was run after the V3 smoke entry point was implemented."
+}
