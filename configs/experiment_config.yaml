@@ -1,0 +1,20 @@
+seed: 4043
+full:
+  n_splits: 5
+  max_subjects: 20
+  train_voxels_per_subject: 12000
+  validation_voxels_per_subject: 30000
+  test_voxel_cap: null
+  knn_neighbors: [3, 5, 11]
+  sigma_mm: [0.7, 1.2, 1.8]
+smoke:
+  n_splits: 2
+  max_subjects: 4
+  train_voxels_per_subject: 1500
+  validation_voxels_per_subject: 2000
+  test_voxel_cap: 5000
+  knn_neighbors: [3, 5]
+  sigma_mm: [0.7, 1.2]
+noise_levels: [0.0, 0.03, 0.05]
+batch_size: 20000
+n_threads: 2

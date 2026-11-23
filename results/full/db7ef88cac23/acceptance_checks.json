@@ -1,0 +1,16 @@
+{
+  "mode": "full",
+  "run_id": "db7ef88cac23",
+  "rows": {
+    "1": 40,
+    "2": 160,
+    "3": 480
+  },
+  "subjects": 20,
+  "zero_noise_reuse": "passed",
+  "seed_consistency": "passed",
+  "identical_saved_noise_images": "passed",
+  "split_leakage_check": "passed",
+  "figures": "passed",
+  "checkpoint_count": 480
+}

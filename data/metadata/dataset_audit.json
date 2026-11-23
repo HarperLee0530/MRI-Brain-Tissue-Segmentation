@@ -1,0 +1,16 @@
+{
+  "subjects": 20,
+  "archive_bytes": 61155307,
+  "sha256": "3a011e058e7055c7a028f3130123b7de148ed8ffc8a4c173f1278100864d08ce",
+  "label_mapping": {
+    "0": "background",
+    "128": "CSF",
+    "192": "GM",
+    "254": "WM"
+  },
+  "label_mapping_source": "Bundled official README and observed scaled label values, tolerance 0.01",
+  "affine_mismatches": 20,
+  "spatial_validation": "Verified subsequently against original official labels and documented slice offsets; see alignment_verified.json",
+  "experiments_run": false,
+  "alignment_evidence": "data/metadata/alignment_verified.json"
+}

@@ -1,0 +1,471 @@
+{
+  "status": "verified",
+  "scope": "Native Analyze voxel pairing verified against original segmentation and official T1 slice offsets; do not resample using inconsistent export origins",
+  "limitation": "Subject 1_24 original first two label slices are outside the distributed Analyze MRI; scoring limited to distributed MRI coverage",
+  "source_seg_sha256": "31b809d4ffa61c930226aaba8a0e8a31c4c02732e94d4f78773a6a5ae7fa0a03",
+  "source_analyze_sha256": "3a011e058e7055c7a028f3130123b7de148ed8ffc8a4c173f1278100864d08ce",
+  "source_readme_sha256": "464b08abf07331a8882a31ad2e5cefcf1badccb74ae61b9a08292194089fbf10",
+  "spacing_source": "Updated official README subject-specific original lattice; axis order column,slice,row",
+  "subjects": [
+    {
+      "subject": "100_23",
+      "offset": 0,
+      "first_image_slice": 1,
+      "expected_padding": 0,
+      "exact_voxel_match": true,
+      "original_shape": [
+        53,
+        256,
+        256
+      ],
+      "native_shape": [
+        63,
+        256,
+        256
+      ],
+      "cropped_original_tissue_voxels": 0,
+      "spacing_array_mm": [
+        0.9375,
+        3.2,
+        0.9375
+      ]
+    },
+    {
+      "subject": "110_3",
+      "offset": 1,
+      "first_image_slice": 0,
+      "expected_padding": 2,
+      "exact_voxel_match": true,
+      "original_shape": [
+        55,
+        256,
+        256
+      ],
+      "native_shape": [
+        64,
+        256,
+        256
+      ],
+      "cropped_original_tissue_voxels": 0,
+      "spacing_array_mm": [
+        1.015625,
+        3.1,
+        1.015625
+      ]
+    },
+    {
+      "subject": "111_2",
+      "offset": 2,
+      "first_image_slice": 0,
+      "expected_padding": 3,
+      "exact_voxel_match": true,
+      "original_shape": [
+        58,
+        256,
+        256
+      ],
+      "native_shape": [
+        64,
+        256,
+        256
+      ],
+      "cropped_original_tissue_voxels": 0,
+      "spacing_array_mm": [
+        1.015625,
+        3.1,
+        1.015625
+      ]
+    },
+    {
+      "subject": "112_2",
+      "offset": 1,
+      "first_image_slice": 1,
+      "expected_padding": 1,
+      "exact_voxel_match": true,
+      "original_shape": [
+        55,
+        256,
+        256
+      ],
+      "native_shape": [
+        63,
+        256,
+        256
+      ],
+      "cropped_original_tissue_voxels": 0,
+      "spacing_array_mm": [
+        1.015625,
+        3.1,
+        1.015625
+      ]
+    },
+    {
+      "subject": "11_3",
+      "offset": 1,
+      "first_image_slice": 1,
+      "expected_padding": 1,
+      "exact_voxel_match": true,
+      "original_shape": [
+        58,
+        256,
+        256
+      ],
+      "native_shape": [
+        63,
+        256,
+        256
+      ],
+      "cropped_original_tissue_voxels": 0,
+      "spacing_array_mm": [
+        0.9375,
+        3.2,
+        0.9375
+      ]
+    },
+    {
+      "subject": "12_3",
+      "offset": 0,
+      "first_image_slice": 1,
+      "expected_padding": 0,
+      "exact_voxel_match": true,
+      "original_shape": [
+        59,
+        256,
+        256
+      ],
+      "native_shape": [
+        63,
+        256,
+        256
+      ],
+      "cropped_original_tissue_voxels": 0,
+      "spacing_array_mm": [
+        0.9375,
+        3.0,
+        0.9375
+      ]
+    },
+    {
+      "subject": "13_3",
+      "offset": 0,
+      "first_image_slice": 1,
+      "expected_padding": 0,
+      "exact_voxel_match": true,
+      "original_shape": [
+        57,
+        256,
+        256
+      ],
+      "native_shape": [
+        63,
+        256,
+        256
+      ],
+      "cropped_original_tissue_voxels": 0,
+      "spacing_array_mm": [
+        0.9375,
+        3.1,
+        0.9375
+      ]
+    },
+    {
+      "subject": "15_3",
+      "offset": 0,
+      "first_image_slice": 1,
+      "expected_padding": 0,
+      "exact_voxel_match": true,
+      "original_shape": [
+        55,
+        256,
+        256
+      ],
+      "native_shape": [
+        60,
+        256,
+        256
+      ],
+      "cropped_original_tissue_voxels": 0,
+      "spacing_array_mm": [
+        1.171751,
+        3.4375,
+        1.171751
+      ]
+    },
+    {
+      "subject": "16_3",
+      "offset": 0,
+      "first_image_slice": 1,
+      "expected_padding": 0,
+      "exact_voxel_match": true,
+      "original_shape": [
+        51,
+        256,
+        256
+      ],
+      "native_shape": [
+        60,
+        256,
+        256
+      ],
+      "cropped_original_tissue_voxels": 0,
+      "spacing_array_mm": [
+        1.171751,
+        3.4375,
+        1.171751
+      ]
+    },
+    {
+      "subject": "17_3",
+      "offset": 3,
+      "first_image_slice": 1,
+      "expected_padding": 3,
+      "exact_voxel_match": true,
+      "original_shape": [
+        57,
+        256,
+        256
+      ],
+      "native_shape": [
+        63,
+        256,
+        256
+      ],
+      "cropped_original_tissue_voxels": 0,
+      "spacing_array_mm": [
+        1.171751,
+        3.125,
+        1.171751
+      ]
+    },
+    {
+      "subject": "191_3",
+      "offset": 3,
+      "first_image_slice": 1,
+      "expected_padding": 3,
+      "exact_voxel_match": true,
+      "original_shape": [
+        56,
+        256,
+        256
+      ],
+      "native_shape": [
+        63,
+        256,
+        256
+      ],
+      "cropped_original_tissue_voxels": 0,
+      "spacing_array_mm": [
+        1.015625,
+        3.0,
+        1.015625
+      ]
+    },
+    {
+      "subject": "1_24",
+      "offset": -4,
+      "first_image_slice": -1,
+      "expected_padding": -2,
+      "exact_voxel_match": true,
+      "original_shape": [
+        57,
+        256,
+        256
+      ],
+      "native_shape": [
+        65,
+        256,
+        256
+      ],
+      "cropped_original_tissue_voxels": 1071,
+      "spacing_array_mm": [
+        1.171751,
+        3.0,
+        1.171751
+      ]
+    },
+    {
+      "subject": "202_3",
+      "offset": 3,
+      "first_image_slice": 1,
+      "expected_padding": 3,
+      "exact_voxel_match": true,
+      "original_shape": [
+        58,
+        256,
+        256
+      ],
+      "native_shape": [
+        63,
+        256,
+        256
+      ],
+      "cropped_original_tissue_voxels": 0,
+      "spacing_array_mm": [
+        1.015625,
+        3.3,
+        1.015625
+      ]
+    },
+    {
+      "subject": "205_3",
+      "offset": 2,
+      "first_image_slice": 1,
+      "expected_padding": 2,
+      "exact_voxel_match": true,
+      "original_shape": [
+        58,
+        256,
+        256
+      ],
+      "native_shape": [
+        63,
+        256,
+        256
+      ],
+      "cropped_original_tissue_voxels": 0,
+      "spacing_array_mm": [
+        1.015625,
+        3.1,
+        1.015625
+      ]
+    },
+    {
+      "subject": "2_4",
+      "offset": 6,
+      "first_image_slice": 1,
+      "expected_padding": 6,
+      "exact_voxel_match": true,
+      "original_shape": [
+        56,
+        256,
+        256
+      ],
+      "native_shape": [
+        65,
+        256,
+        256
+      ],
+      "cropped_original_tissue_voxels": 0,
+      "spacing_array_mm": [
+        1.171751,
+        3.125,
+        1.171751
+      ]
+    },
+    {
+      "subject": "4_8",
+      "offset": 8,
+      "first_image_slice": 7,
+      "expected_padding": 2,
+      "exact_voxel_match": true,
+      "original_shape": [
+        55,
+        256,
+        256
+      ],
+      "native_shape": [
+        61,
+        256,
+        256
+      ],
+      "cropped_original_tissue_voxels": 0,
+      "spacing_array_mm": [
+        1.171751,
+        3.125,
+        1.171751
+      ]
+    },
+    {
+      "subject": "5_8",
+      "offset": 1,
+      "first_image_slice": 1,
+      "expected_padding": 1,
+      "exact_voxel_match": true,
+      "original_shape": [
+        57,
+        256,
+        256
+      ],
+      "native_shape": [
+        60,
+        256,
+        256
+      ],
+      "cropped_original_tissue_voxels": 0,
+      "spacing_array_mm": [
+        1.171751,
+        3.125,
+        1.171751
+      ]
+    },
+    {
+      "subject": "6_10",
+      "offset": 0,
+      "first_image_slice": 1,
+      "expected_padding": 0,
+      "exact_voxel_match": true,
+      "original_shape": [
+        61,
+        256,
+        256
+      ],
+      "native_shape": [
+        63,
+        256,
+        256
+      ],
+      "cropped_original_tissue_voxels": 0,
+      "spacing_array_mm": [
+        1.171751,
+        3.125,
+        1.171751
+      ]
+    },
+    {
+      "subject": "7_8",
+      "offset": 0,
+      "first_image_slice": 1,
+      "expected_padding": 0,
+      "exact_voxel_match": true,
+      "original_shape": [
+        56,
+        256,
+        256
+      ],
+      "native_shape": [
+        60,
+        256,
+        256
+      ],
+      "cropped_original_tissue_voxels": 0,
+      "spacing_array_mm": [
+        1.171751,
+        3.125,
+        1.171751
+      ]
+    },
+    {
+      "subject": "8_4",
+      "offset": 2,
+      "first_image_slice": 1,
+      "expected_padding": 2,
+      "exact_voxel_match": true,
+      "original_shape": [
+        55,
+        256,
+        256
+      ],
+      "native_shape": [
+        63,
+        256,
+        256
+      ],
+      "cropped_original_tissue_voxels": 0,
+      "spacing_array_mm": [
+        1.171751,
+        3.125,
+        1.171751
+      ]
+    }
+  ]
+}
