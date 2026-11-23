@@ -42,3 +42,8 @@ desktop.ini
 # V3 local-only material
 /results/v3/smoke/
 /results/v3/**/local_segmentation_not_for_publication.png
+
+# V4 local-only artifacts
+/results/v4/smoke/
+/results/v4/LATEST_SMOKE.txt
+/results/v4/**/local_gate_segmentation.png

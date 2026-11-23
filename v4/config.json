@@ -1,0 +1,10 @@
+﻿{
+ "seed": 4043,
+ "gate_budget": {"smoke": 450, "full": 2000},
+ "sampling": ["natural", "balanced"],
+ "k": [5, 11, 21],
+ "thresholds": [0.15, 0.25, 0.35, 0.50],
+ "recall_tolerance": 0.02,
+ "proxy_fixed_anchor_normalization": "zscore",
+ "v3_run": "667641b258c8"
+}
