@@ -1,0 +1,12 @@
+{
+  "mode": "full",
+  "run_id": "938375f4829c",
+  "subjects": 20,
+  "folds": 5,
+  "records": 160,
+  "frozen_G0_exact": true,
+  "archives_unchanged": true,
+  "splits_and_inner_selection_verified": true,
+  "equal_budget": true,
+  "full_volume_rescore": true
+}

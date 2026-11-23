@@ -1,0 +1,12 @@
+{
+  "mode": "smoke",
+  "run_id": "05d139ee4a81",
+  "subjects": 4,
+  "folds": 2,
+  "records": 32,
+  "frozen_G0_exact": true,
+  "archives_unchanged": true,
+  "splits_and_inner_selection_verified": true,
+  "equal_budget": true,
+  "full_volume_rescore": true
+}

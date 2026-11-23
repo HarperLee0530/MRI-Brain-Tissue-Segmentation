@@ -1,0 +1,6 @@
+{
+  "tests_passed": 40,
+  "elapsed_seconds": 9.49,
+  "invocation": "pytest -q -p no:cacheprovider; verified data source and repository checkout",
+  "smoke_recovery": "checkpoint SHA-256 unchanged"
+}

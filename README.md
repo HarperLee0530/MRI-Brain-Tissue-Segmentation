@@ -76,6 +76,21 @@ The selection rule uses training-only inner validation. Outer comparisons descri
 
 [V3 results](reports/V3_RESULTS.md) ? [Course slide mapping](reports/V3_LECTURE_ALIGNMENT.md) ? [Protocol and reproduction](reports/V3_METHODOLOGY.md) ? [Changelog](reports/V3_CHANGELOG.md)
 
+## V4: tested binary tissue gate
+
+V4 tests whether a supervised binary KNN can reject in-mask Other voxels while preserving tissue recall. All outer comparisons reuse the frozen V3 predictions. The gate uses local appearance, with relative XYZ in G2. Recall constraints and gate settings are evaluated on training-only held-out subjects.
+
+| Condition | Macro-F1 | CSF F1 | GM F1 | WM F1 | Other FP |
+|---|---:|---:|---:|---:|---:|
+| V3 frozen core | 0.6128 | 0.5042 | 0.6371 | 0.6972 | 5.8686% |
+| V4 appearance gate | 0.6139 | 0.4907 | 0.6489 | 0.7020 | 5.2081% |
+| V4 appearance + spatial gate | 0.6708 | 0.5509 | 0.7352 | 0.7264 | 1.9386% |
+| V4 inner-selected rule | 0.6605 | 0.5470 | 0.7166 | 0.7180 | 2.5126% |
+
+G3 enabled a gate in 4/5 folds. The inner-selected gate improved mean Macro-F1 on these subjects. The paired mean change was **+0.0477** with a descriptive 95% bootstrap interval [+0.0176, +0.0777]. The repeated use of IBSR 20 motivates independent validation.
+
+[V4 results](reports/V4_RESULTS.md) ? [Methodology](reports/V4_METHODOLOGY.md) ? [COMP4043 alignment](reports/V4_LECTURE_ALIGNMENT.md) ? [Changelog](reports/V4_CHANGELOG.md)
+
 ## Reproduce the study
 
 The repository preserves the checksum-verified pre-V2 source snapshot at `v1.0` and the V2 publication at `v2.0`. For environment setup, authorized dataset preparation and experiment commands, see the [reproduction guide](README_RUN.md). The [V2 run manifest](results/v2/experiments/full/36f4c55febf9/manifest.json), [formal acceptance record](results/v2/experiments/full/36f4c55febf9/final_acceptance.json) and [per-subject results](results/v2/experiments/full/36f4c55febf9/tables/per_subject.csv) support score and split auditing.

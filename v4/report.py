@@ -1,4 +1,4 @@
-﻿"""Publish measured V4 metrics, paired subject contrasts and diagnostic figures."""
+"""Publish measured V4 metrics, paired subject contrasts and diagnostic figures."""
 import argparse
 from pathlib import Path
 
@@ -177,11 +177,16 @@ def results(out,source):
         for r in p["trials"]:
             detail.append(dict(fold=p["fold"],**r["spec"],**r["mean"],**{f"{k}_drop":v for k,v in r["recall_drops"].items()},
                                rejection_reason="; ".join(r["violations"])))
-    pd.DataFrame(detail).to_csv(out/"gate_selection.csv",index=False)
+    grid = pd.DataFrame(detail)
+    grid.to_csv(out/"gate_selection.csv",index=False)
+    matched = grid.pivot(index=["fold","sampling","k","threshold"],columns="group",
+                         values=["macro_f1","CSF_recall","tissue_recall"])
+    comparison = matched.xs("G2",axis=1,level=1)-matched.xs("G1",axis=1,level=1)
+    comparison.to_csv(out/"matched_inner_space_delta.csv")
     lines+=["","The fixed sample budget and common acquisition rule apply to every matched training candidate. "
             "G1 and G2 can choose different hyperparameters through inner validation. Their outer comparison therefore "
             "reflects separately tuned pipelines. Spatial-only paired inner contrasts can be recovered from the matched "
-            "sampling/k/threshold rows in gate_selection.csv. Ineligible active settings remain descriptive ablations "
+            "sampling/k/threshold rows in matched_inner_space_delta.csv. Ineligible active settings remain descriptive ablations "
             "and cannot win G3.","",
             "## What the gate rejected","",
             "| Group | Total | Correct Other | True CSF | True GM | True WM | In-mask Tissue recall | In-mask Other recall |",
@@ -190,6 +195,18 @@ def results(out,source):
         vals=[int(window[c].sum()) for c in ["rejected_total",*REJECT]]
         lines.append(f"| {g} | "+" | ".join(f"{value:,}" for value in vals)+
                      f" | {window.gate_tissue_recall.mean():.2%} | {window.gate_other_recall.mean():.2%} |")
+    detection_change = mean.loc["G3","tissue_recall"]-mean.loc["G0","tissue_recall"]
+    precision_delta = mean.loc["G3","CSF_precision"]-mean.loc["G0","CSF_precision"]
+    limit = manifest["config"]["recall_tolerance"]
+    exceeded = [label for label,delta in (("CSF recall",csf_drop),("overall tissue detection recall",detection_change))
+                if delta < -limit]
+    lines += ["",
+              f"On outer subjects, CSF precision changed by {precision_delta*100:+.3f} percentage points "
+              f"and overall tissue detection recall by {detection_change*100:+.3f} points. "
+              + ("The outer mean recall loss exceeded the inner 2-point tolerance for "
+                 + " and ".join(exceeded) + ". " if exceeded else "")
+              + "The tolerance governed inner selection only. An outer breach is evidence of a trade-off, "
+                "and was retained without retuning. The F1 comparison and recall protection answer different questions."]
     lines+=["","The overall tissue recall in the main table counts a true tissue marked as any tissue. "
             "Per-tissue recall requires its exact tissue class. Gate recall denominators contain only in-mask voxels. "
             "Rejecting a true tissue can leave its correct-class FN in place or introduce a new FN, depending on the "
@@ -219,7 +236,7 @@ def results(out,source):
     rel="../"+out.relative_to(ROOT).as_posix()
     lines+=[" · ".join(f"[{f}]({rel}/{f})" for f in
         ["manifest.json","acceptance.json","per_subject.csv","summary.csv","paired.csv","gate_selection.csv",
-         "gate_rejection_breakdown.csv","training_samples.csv","noise_results.csv"]),
+         "matched_inner_space_delta.csv","gate_rejection_breakdown.csv","training_samples.csv","noise_results.csv"]),
         "",f"![Selected noise comparison]({rel}/figures/noise.png)",""]
     (ROOT/"reports/V4_RESULTS.md").write_text("\n".join(lines),encoding="utf-8")
     print(mean[["macro_f1",*[t+"_f1" for t in TISSUES],"background_false_positive_rate","CSF_recall"]].to_string())
@@ -232,4 +249,3 @@ if __name__=="__main__":
     p.add_argument("--data-project",required=True,type=lambda v:Path(v).resolve())
     a=p.parse_args()
     results(a.run,a.data_project)
-
