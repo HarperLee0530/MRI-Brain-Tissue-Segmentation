@@ -1,0 +1,14 @@
+{
+  "mode": "smoke",
+  "run_id": "f605e4f4f142",
+  "subjects": 5,
+  "records": 45,
+  "original_selection_replay": true,
+  "archives_unchanged": true,
+  "R0_R1_match": true,
+  "saved_predictions_rescored": true,
+  "threshold_only": true,
+  "outer_labels_used_in_selection": false,
+  "new_inference_records": 9,
+  "training_performed": false
+}

@@ -1,0 +1,235 @@
+{
+  "mode": "full",
+  "run_id": "f605e4f4f142",
+  "config": {
+    "source_run": "938375f4829c",
+    "thresholds": [
+      0.15,
+      0.25,
+      0.35,
+      0.5
+    ],
+    "mean_tolerance": 0.01,
+    "subject_tolerance": 0.05
+  },
+  "source_v4_config": {
+    "seed": 4043,
+    "gate_budget": {
+      "smoke": 450,
+      "full": 2000
+    },
+    "sampling": [
+      "natural",
+      "balanced"
+    ],
+    "k": [
+      5,
+      11,
+      21
+    ],
+    "thresholds": [
+      0.15,
+      0.25,
+      0.35,
+      0.5
+    ],
+    "recall_tolerance": 0.02,
+    "proxy_fixed_anchor_normalization": "zscore",
+    "v3_run": "667641b258c8",
+    "v3": {
+      "seed": 4043,
+      "k": 11,
+      "batch": 24000,
+      "budget": {
+        "smoke": 600,
+        "full": 3000
+      },
+      "sampling": [
+        0.025,
+        0.05,
+        0.1,
+        0.15
+      ],
+      "spatial": [
+        0.0,
+        0.25,
+        0.5,
+        1.0,
+        2.0
+      ],
+      "rejection": [
+        0.5,
+        0.6,
+        0.7,
+        0.8
+      ],
+      "noise": [
+        0.0,
+        0.03,
+        0.05
+      ],
+      "radius_mm": 1.5,
+      "v2_run": "36f4c55febf9"
+    }
+  },
+  "folds": [
+    {
+      "fold": 0,
+      "train": [
+        "110_3",
+        "112_2",
+        "12_3",
+        "13_3",
+        "15_3",
+        "16_3",
+        "17_3",
+        "191_3",
+        "1_24",
+        "202_3",
+        "205_3",
+        "2_4",
+        "4_8",
+        "5_8",
+        "7_8",
+        "8_4"
+      ],
+      "test": [
+        "100_23",
+        "111_2",
+        "11_3",
+        "6_10"
+      ]
+    },
+    {
+      "fold": 1,
+      "train": [
+        "100_23",
+        "110_3",
+        "111_2",
+        "11_3",
+        "12_3",
+        "13_3",
+        "16_3",
+        "17_3",
+        "202_3",
+        "205_3",
+        "2_4",
+        "4_8",
+        "5_8",
+        "6_10",
+        "7_8",
+        "8_4"
+      ],
+      "test": [
+        "112_2",
+        "15_3",
+        "191_3",
+        "1_24"
+      ]
+    },
+    {
+      "fold": 2,
+      "train": [
+        "100_23",
+        "110_3",
+        "111_2",
+        "112_2",
+        "11_3",
+        "12_3",
+        "15_3",
+        "17_3",
+        "191_3",
+        "1_24",
+        "202_3",
+        "205_3",
+        "4_8",
+        "5_8",
+        "6_10",
+        "8_4"
+      ],
+      "test": [
+        "13_3",
+        "16_3",
+        "2_4",
+        "7_8"
+      ]
+    },
+    {
+      "fold": 3,
+      "train": [
+        "100_23",
+        "110_3",
+        "111_2",
+        "112_2",
+        "11_3",
+        "13_3",
+        "15_3",
+        "16_3",
+        "191_3",
+        "1_24",
+        "202_3",
+        "205_3",
+        "2_4",
+        "5_8",
+        "6_10",
+        "7_8"
+      ],
+      "test": [
+        "12_3",
+        "17_3",
+        "4_8",
+        "8_4"
+      ]
+    },
+    {
+      "fold": 4,
+      "train": [
+        "100_23",
+        "111_2",
+        "112_2",
+        "11_3",
+        "12_3",
+        "13_3",
+        "15_3",
+        "16_3",
+        "17_3",
+        "191_3",
+        "1_24",
+        "2_4",
+        "4_8",
+        "6_10",
+        "7_8",
+        "8_4"
+      ],
+      "test": [
+        "110_3",
+        "202_3",
+        "205_3",
+        "5_8"
+      ]
+    }
+  ],
+  "hashes": {
+    "results/v4/full/938375f4829c/manifest.json": "745aefc8868937d037e2c6a83c97e9f15b7ff158f037df652a284bf2af956c53",
+    "results/v4/full/938375f4829c/acceptance.json": "57690b5e91deb5c92b5f768029ddd320764474c4dd0daa4261d80e3dacb80bce",
+    "results/v4/full/938375f4829c/selection/f0.json": "3ac575c6c871130b5953dd23b536772eaa1ee276ed6f81ee2903543c05b376dc",
+    "results/v4/full/938375f4829c/selection/f1.json": "72789a72ccbd47d76edf8b60e3231a5c01f960496fda65dfe4c3f7d5c7c898a6",
+    "results/v4/full/938375f4829c/selection/f2.json": "3696298fd5790080ea4aabf9939597308e8667328cf99cbc30628d4deff24d01",
+    "results/v4/full/938375f4829c/selection/f3.json": "f3b7527bb1f2899311190e6b2cad28dac534d05121c58c3513c9740a750748a7",
+    "results/v4/full/938375f4829c/selection/f4.json": "fd1e2978ddd6037629a6ff10b813daedaa7b7643a88aa01f5c929ba98b40ba7d",
+    "v3/__init__.py": "ac922985a7d403d27a020d7ad547b8b5a52cad351d9700532860b2e886d91cdb",
+    "v3/methods.py": "cd7aa8f97361fb5564e29d4057df5d831d6106df26851104b50d6f84b9a26bd9",
+    "v3/run.py": "e6a15a6271ee49db2ecdfaef6bdef1ed33bf36571a3a2bdaae58efc75cecdfe0",
+    "v4/__init__.py": "a821f813253c34ac3da6bc9411a0e902f2ca87fb86856a7a13425621ef0ea1f3",
+    "v4/gate.py": "c4b914917206195ccf3ee42ce0c50d1eabb4a39ccb7648fd0f0504c0560319e6",
+    "v4/run.py": "b2ffcf8206f81d491498e88721321e7a1755ceff756ab8ff8335ac7217a59f37",
+    "v4_1/__init__.py": "53fd67bd58717442d90c4b908cc8d72df48cd6cc961b561bfea4157f3622d7ba",
+    "v4_1/run.py": "42f2dac557bf3adbdfb5c251ff1f8c594163f345db1ff6076a3c6a725e43990b",
+    "v4_1/selection.py": "89b34fb243b37645e984a3b3a938b74504b46b4574cbb75d158007b3efa5792a"
+  },
+  "metric": "full4_tissue_macro_v2",
+  "threshold_evidence": "archived V4 subject-level inner metrics",
+  "training": false,
+  "outer_tuning": false,
+  "undefined_recall_policy": "fail closed for enabled candidate if a validation subject lacks any true class"
+}

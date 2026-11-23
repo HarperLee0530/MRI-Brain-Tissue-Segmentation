@@ -1,0 +1,1771 @@
+{
+  "0": {
+    "validation": [
+      "17_3",
+      "112_2",
+      "8_4",
+      "205_3"
+    ],
+    "class_support": {
+      "17_3": {
+        "CSF_recall": 4021,
+        "GM_recall": 192964,
+        "WM_recall": 115197,
+        "tissue_recall": 312182
+      },
+      "112_2": {
+        "CSF_recall": 5212,
+        "GM_recall": 241083,
+        "WM_recall": 135715,
+        "tissue_recall": 382010
+      },
+      "8_4": {
+        "CSF_recall": 5432,
+        "GM_recall": 204609,
+        "WM_recall": 125012,
+        "tissue_recall": 335053
+      },
+      "205_3": {
+        "CSF_recall": 8672,
+        "GM_recall": 255052,
+        "WM_recall": 161077,
+        "tissue_recall": 424801
+      }
+    },
+    "old": {
+      "spec": {
+        "group": "G2",
+        "sampling": "natural",
+        "k": 5,
+        "threshold": 0.15
+      },
+      "inner_macro": 0.7037728543761242,
+      "gain": 0.01845336494090044,
+      "max_rejected_votes": 0,
+      "equivalents": [
+        0.15
+      ],
+      "reasons": [
+        "mean:CSF_recall",
+        "mean:GM_recall"
+      ],
+      "by_subject": {
+        "17_3": {
+          "CSF_recall": 0.0019895548371052785,
+          "GM_recall": 0.0022905826993636635,
+          "WM_recall": 0.0,
+          "tissue_recall": 0.0015119385486671577
+        },
+        "112_2": {
+          "CSF_recall": 0.012854950115118946,
+          "GM_recall": 0.0037124143967015577,
+          "WM_recall": 2.2105146814999088e-05,
+          "tissue_recall": 0.002662233972932637
+        },
+        "8_4": {
+          "CSF_recall": 0.03718703976435933,
+          "GM_recall": 0.03419693170877136,
+          "WM_recall": 0.0005919431734553449,
+          "tissue_recall": 0.023282883603489624
+        },
+        "205_3": {
+          "CSF_recall": 0.0025369003690036696,
+          "GM_recall": 0.009225569687750013,
+          "WM_recall": 0.00019866275135493883,
+          "tissue_recall": 0.006146407376630414
+        }
+      },
+      "mean_loss": {
+        "CSF_recall": 0.013642111271396806,
+        "GM_recall": 0.012356374623146649,
+        "WM_recall": 0.0002031777679063207,
+        "tissue_recall": 0.008400865875429958
+      },
+      "worst_loss": {
+        "CSF_recall": 0.03718703976435933,
+        "GM_recall": 0.03419693170877136,
+        "WM_recall": 0.0005919431734553449,
+        "tissue_recall": 0.023282883603489624
+      },
+      "undefined": []
+    },
+    "new": {
+      "spec": null,
+      "inner_macro": 0.6853194894352238,
+      "gain": 0.0,
+      "max_rejected_votes": -1,
+      "equivalents": [
+        null
+      ],
+      "reasons": [],
+      "by_subject": {
+        "17_3": {
+          "CSF_recall": 0.0,
+          "GM_recall": 0.0,
+          "WM_recall": 0.0,
+          "tissue_recall": 0.0
+        },
+        "112_2": {
+          "CSF_recall": 0.0,
+          "GM_recall": 0.0,
+          "WM_recall": 0.0,
+          "tissue_recall": 0.0
+        },
+        "8_4": {
+          "CSF_recall": 0.0,
+          "GM_recall": 0.0,
+          "WM_recall": 0.0,
+          "tissue_recall": 0.0
+        },
+        "205_3": {
+          "CSF_recall": 0.0,
+          "GM_recall": 0.0,
+          "WM_recall": 0.0,
+          "tissue_recall": 0.0
+        }
+      },
+      "mean_loss": {
+        "CSF_recall": 0.0,
+        "GM_recall": 0.0,
+        "WM_recall": 0.0,
+        "tissue_recall": 0.0
+      },
+      "worst_loss": {
+        "CSF_recall": 0.0,
+        "GM_recall": 0.0,
+        "WM_recall": 0.0,
+        "tissue_recall": 0.0
+      },
+      "undefined": []
+    },
+    "candidates": [
+      {
+        "spec": null,
+        "inner_macro": 0.6853194894352238,
+        "gain": 0.0,
+        "max_rejected_votes": -1,
+        "equivalents": [
+          null
+        ],
+        "reasons": [],
+        "by_subject": {
+          "17_3": {
+            "CSF_recall": 0.0,
+            "GM_recall": 0.0,
+            "WM_recall": 0.0,
+            "tissue_recall": 0.0
+          },
+          "112_2": {
+            "CSF_recall": 0.0,
+            "GM_recall": 0.0,
+            "WM_recall": 0.0,
+            "tissue_recall": 0.0
+          },
+          "8_4": {
+            "CSF_recall": 0.0,
+            "GM_recall": 0.0,
+            "WM_recall": 0.0,
+            "tissue_recall": 0.0
+          },
+          "205_3": {
+            "CSF_recall": 0.0,
+            "GM_recall": 0.0,
+            "WM_recall": 0.0,
+            "tissue_recall": 0.0
+          }
+        },
+        "mean_loss": {
+          "CSF_recall": 0.0,
+          "GM_recall": 0.0,
+          "WM_recall": 0.0,
+          "tissue_recall": 0.0
+        },
+        "worst_loss": {
+          "CSF_recall": 0.0,
+          "GM_recall": 0.0,
+          "WM_recall": 0.0,
+          "tissue_recall": 0.0
+        },
+        "undefined": []
+      },
+      {
+        "spec": {
+          "group": "G2",
+          "sampling": "natural",
+          "k": 5,
+          "threshold": 0.15
+        },
+        "inner_macro": 0.7037728543761242,
+        "gain": 0.01845336494090044,
+        "max_rejected_votes": 0,
+        "equivalents": [
+          0.15
+        ],
+        "reasons": [
+          "mean:CSF_recall",
+          "mean:GM_recall"
+        ],
+        "by_subject": {
+          "17_3": {
+            "CSF_recall": 0.0019895548371052785,
+            "GM_recall": 0.0022905826993636635,
+            "WM_recall": 0.0,
+            "tissue_recall": 0.0015119385486671577
+          },
+          "112_2": {
+            "CSF_recall": 0.012854950115118946,
+            "GM_recall": 0.0037124143967015577,
+            "WM_recall": 2.2105146814999088e-05,
+            "tissue_recall": 0.002662233972932637
+          },
+          "8_4": {
+            "CSF_recall": 0.03718703976435933,
+            "GM_recall": 0.03419693170877136,
+            "WM_recall": 0.0005919431734553449,
+            "tissue_recall": 0.023282883603489624
+          },
+          "205_3": {
+            "CSF_recall": 0.0025369003690036696,
+            "GM_recall": 0.009225569687750013,
+            "WM_recall": 0.00019866275135493883,
+            "tissue_recall": 0.006146407376630414
+          }
+        },
+        "mean_loss": {
+          "CSF_recall": 0.013642111271396806,
+          "GM_recall": 0.012356374623146649,
+          "WM_recall": 0.0002031777679063207,
+          "tissue_recall": 0.008400865875429958
+        },
+        "worst_loss": {
+          "CSF_recall": 0.03718703976435933,
+          "GM_recall": 0.03419693170877136,
+          "WM_recall": 0.0005919431734553449,
+          "tissue_recall": 0.023282883603489624
+        },
+        "undefined": []
+      },
+      {
+        "spec": {
+          "group": "G2",
+          "sampling": "natural",
+          "k": 5,
+          "threshold": 0.25
+        },
+        "inner_macro": 0.7080377556888955,
+        "gain": 0.02271826625367168,
+        "max_rejected_votes": 1,
+        "equivalents": [
+          0.25,
+          0.35
+        ],
+        "reasons": [
+          "mean:CSF_recall",
+          "mean:GM_recall",
+          "mean:tissue_recall",
+          "subject:CSF_recall",
+          "subject:GM_recall",
+          "subject:tissue_recall"
+        ],
+        "by_subject": {
+          "17_3": {
+            "CSF_recall": 0.012683412086545665,
+            "GM_recall": 0.010504550071515961,
+            "WM_recall": 5.208468970541169e-05,
+            "tissue_recall": 0.0070535777206885975
+          },
+          "112_2": {
+            "CSF_recall": 0.043937068303914084,
+            "GM_recall": 0.014671295777802684,
+            "WM_recall": 0.0005305235235603112,
+            "tissue_recall": 0.010769351587654796
+          },
+          "8_4": {
+            "CSF_recall": 0.06296023564064801,
+            "GM_recall": 0.09461949376615886,
+            "WM_recall": 0.003167695901193479,
+            "tissue_recall": 0.06530608590282738
+          },
+          "205_3": {
+            "CSF_recall": 0.01845018450184499,
+            "GM_recall": 0.03291485657826643,
+            "WM_recall": 0.0009436480689359872,
+            "tissue_recall": 0.022657667943342785
+          }
+        },
+        "mean_loss": {
+          "CSF_recall": 0.03450772513323819,
+          "GM_recall": 0.03817754904843598,
+          "WM_recall": 0.0011734880458487973,
+          "tissue_recall": 0.02644667078862839
+        },
+        "worst_loss": {
+          "CSF_recall": 0.06296023564064801,
+          "GM_recall": 0.09461949376615886,
+          "WM_recall": 0.003167695901193479,
+          "tissue_recall": 0.06530608590282738
+        },
+        "undefined": []
+      },
+      {
+        "spec": {
+          "group": "G2",
+          "sampling": "natural",
+          "k": 5,
+          "threshold": 0.5
+        },
+        "inner_macro": 0.703388790987258,
+        "gain": 0.018069301552034234,
+        "max_rejected_votes": 2,
+        "equivalents": [
+          0.5
+        ],
+        "reasons": [
+          "mean:CSF_recall",
+          "mean:GM_recall",
+          "mean:tissue_recall",
+          "subject:CSF_recall",
+          "subject:GM_recall",
+          "subject:tissue_recall"
+        ],
+        "by_subject": {
+          "17_3": {
+            "CSF_recall": 0.05794578463068889,
+            "GM_recall": 0.03058083373064413,
+            "WM_recall": 0.00039063517279092075,
+            "tissue_recall": 0.02106783863259254
+          },
+          "112_2": {
+            "CSF_recall": 0.0892171910974674,
+            "GM_recall": 0.04509650203456905,
+            "WM_recall": 0.003544191872674296,
+            "tissue_recall": 0.03351482945472639
+          },
+          "8_4": {
+            "CSF_recall": 0.12684094256259199,
+            "GM_recall": 0.17827661539814965,
+            "WM_recall": 0.010422999392058374,
+            "tissue_recall": 0.12762756936962216
+          },
+          "205_3": {
+            "CSF_recall": 0.06595940959409596,
+            "GM_recall": 0.07932892116117507,
+            "WM_recall": 0.003222061498537987,
+            "tissue_recall": 0.055564840949056116
+          }
+        },
+        "mean_loss": {
+          "CSF_recall": 0.08499083197121106,
+          "GM_recall": 0.08332071808113448,
+          "WM_recall": 0.0043949719840153945,
+          "tissue_recall": 0.0594437696014993
+        },
+        "worst_loss": {
+          "CSF_recall": 0.12684094256259199,
+          "GM_recall": 0.17827661539814965,
+          "WM_recall": 0.010422999392058374,
+          "tissue_recall": 0.12762756936962216
+        },
+        "undefined": []
+      }
+    ],
+    "reason": "no enabled candidate passed"
+  },
+  "1": {
+    "validation": [
+      "4_8",
+      "8_4",
+      "13_3",
+      "2_4"
+    ],
+    "class_support": {
+      "4_8": {
+        "CSF_recall": 6245,
+        "GM_recall": 177502,
+        "WM_recall": 107949,
+        "tissue_recall": 291696
+      },
+      "8_4": {
+        "CSF_recall": 5432,
+        "GM_recall": 204609,
+        "WM_recall": 125012,
+        "tissue_recall": 335053
+      },
+      "13_3": {
+        "CSF_recall": 4818,
+        "GM_recall": 304385,
+        "WM_recall": 194258,
+        "tissue_recall": 503461
+      },
+      "2_4": {
+        "CSF_recall": 3052,
+        "GM_recall": 188962,
+        "WM_recall": 118895,
+        "tissue_recall": 310909
+      }
+    },
+    "old": {
+      "spec": null,
+      "inner_macro": 0.5743207977702269,
+      "gain": 0.0,
+      "max_rejected_votes": -1,
+      "equivalents": [
+        null
+      ],
+      "reasons": [],
+      "by_subject": {
+        "4_8": {
+          "CSF_recall": 0.0,
+          "GM_recall": 0.0,
+          "WM_recall": 0.0,
+          "tissue_recall": 0.0
+        },
+        "8_4": {
+          "CSF_recall": 0.0,
+          "GM_recall": 0.0,
+          "WM_recall": 0.0,
+          "tissue_recall": 0.0
+        },
+        "13_3": {
+          "CSF_recall": 0.0,
+          "GM_recall": 0.0,
+          "WM_recall": 0.0,
+          "tissue_recall": 0.0
+        },
+        "2_4": {
+          "CSF_recall": 0.0,
+          "GM_recall": 0.0,
+          "WM_recall": 0.0,
+          "tissue_recall": 0.0
+        }
+      },
+      "mean_loss": {
+        "CSF_recall": 0.0,
+        "GM_recall": 0.0,
+        "WM_recall": 0.0,
+        "tissue_recall": 0.0
+      },
+      "worst_loss": {
+        "CSF_recall": 0.0,
+        "GM_recall": 0.0,
+        "WM_recall": 0.0,
+        "tissue_recall": 0.0
+      },
+      "undefined": []
+    },
+    "new": {
+      "spec": null,
+      "inner_macro": 0.5743207977702269,
+      "gain": 0.0,
+      "max_rejected_votes": -1,
+      "equivalents": [
+        null
+      ],
+      "reasons": [],
+      "by_subject": {
+        "4_8": {
+          "CSF_recall": 0.0,
+          "GM_recall": 0.0,
+          "WM_recall": 0.0,
+          "tissue_recall": 0.0
+        },
+        "8_4": {
+          "CSF_recall": 0.0,
+          "GM_recall": 0.0,
+          "WM_recall": 0.0,
+          "tissue_recall": 0.0
+        },
+        "13_3": {
+          "CSF_recall": 0.0,
+          "GM_recall": 0.0,
+          "WM_recall": 0.0,
+          "tissue_recall": 0.0
+        },
+        "2_4": {
+          "CSF_recall": 0.0,
+          "GM_recall": 0.0,
+          "WM_recall": 0.0,
+          "tissue_recall": 0.0
+        }
+      },
+      "mean_loss": {
+        "CSF_recall": 0.0,
+        "GM_recall": 0.0,
+        "WM_recall": 0.0,
+        "tissue_recall": 0.0
+      },
+      "worst_loss": {
+        "CSF_recall": 0.0,
+        "GM_recall": 0.0,
+        "WM_recall": 0.0,
+        "tissue_recall": 0.0
+      },
+      "undefined": []
+    },
+    "candidates": [
+      {
+        "spec": null,
+        "inner_macro": 0.5743207977702269,
+        "gain": 0.0,
+        "max_rejected_votes": -1,
+        "equivalents": [
+          null
+        ],
+        "reasons": [],
+        "by_subject": {
+          "4_8": {
+            "CSF_recall": 0.0,
+            "GM_recall": 0.0,
+            "WM_recall": 0.0,
+            "tissue_recall": 0.0
+          },
+          "8_4": {
+            "CSF_recall": 0.0,
+            "GM_recall": 0.0,
+            "WM_recall": 0.0,
+            "tissue_recall": 0.0
+          },
+          "13_3": {
+            "CSF_recall": 0.0,
+            "GM_recall": 0.0,
+            "WM_recall": 0.0,
+            "tissue_recall": 0.0
+          },
+          "2_4": {
+            "CSF_recall": 0.0,
+            "GM_recall": 0.0,
+            "WM_recall": 0.0,
+            "tissue_recall": 0.0
+          }
+        },
+        "mean_loss": {
+          "CSF_recall": 0.0,
+          "GM_recall": 0.0,
+          "WM_recall": 0.0,
+          "tissue_recall": 0.0
+        },
+        "worst_loss": {
+          "CSF_recall": 0.0,
+          "GM_recall": 0.0,
+          "WM_recall": 0.0,
+          "tissue_recall": 0.0
+        },
+        "undefined": []
+      }
+    ],
+    "reason": "V4 gate disabled; identity preserved"
+  },
+  "2": {
+    "validation": [
+      "205_3",
+      "17_3",
+      "5_8",
+      "110_3"
+    ],
+    "class_support": {
+      "205_3": {
+        "CSF_recall": 8672,
+        "GM_recall": 255052,
+        "WM_recall": 161077,
+        "tissue_recall": 424801
+      },
+      "17_3": {
+        "CSF_recall": 4021,
+        "GM_recall": 192964,
+        "WM_recall": 115197,
+        "tissue_recall": 312182
+      },
+      "5_8": {
+        "CSF_recall": 5587,
+        "GM_recall": 200234,
+        "WM_recall": 114515,
+        "tissue_recall": 320336
+      },
+      "110_3": {
+        "CSF_recall": 5345,
+        "GM_recall": 280798,
+        "WM_recall": 150155,
+        "tissue_recall": 436298
+      }
+    },
+    "old": {
+      "spec": {
+        "group": "G2",
+        "sampling": "natural",
+        "k": 5,
+        "threshold": 0.25
+      },
+      "inner_macro": 0.7306664227466028,
+      "gain": 0.06235641222109467,
+      "max_rejected_votes": 1,
+      "equivalents": [
+        0.25,
+        0.35
+      ],
+      "reasons": [
+        "mean:CSF_recall",
+        "mean:GM_recall"
+      ],
+      "by_subject": {
+        "205_3": {
+          "CSF_recall": 0.018911439114391193,
+          "GM_recall": 0.018360961686244348,
+          "WM_recall": 0.0004904486674075503,
+          "tissue_recall": 0.01232341731775577
+        },
+        "17_3": {
+          "CSF_recall": 0.013429495150460102,
+          "GM_recall": 0.0066851848013100845,
+          "WM_recall": 6.944625294058593e-05,
+          "tissue_recall": 0.00460949061765259
+        },
+        "5_8": {
+          "CSF_recall": 0.0066225165562914245,
+          "GM_recall": 0.007091702707831882,
+          "WM_recall": 0.0002532419333711733,
+          "tissue_recall": 0.005934393886419254
+        },
+        "110_3": {
+          "CSF_recall": 0.023386342376052305,
+          "GM_recall": 0.022517966652184085,
+          "WM_recall": 0.0019313376177949593,
+          "tissue_recall": 0.016610206785270698
+        }
+      },
+      "mean_loss": {
+        "CSF_recall": 0.015587448299298756,
+        "GM_recall": 0.0136639539618926,
+        "WM_recall": 0.0006861186178785672,
+        "tissue_recall": 0.009869377151774578
+      },
+      "worst_loss": {
+        "CSF_recall": 0.023386342376052305,
+        "GM_recall": 0.022517966652184085,
+        "WM_recall": 0.0019313376177949593,
+        "tissue_recall": 0.016610206785270698
+      },
+      "undefined": []
+    },
+    "new": {
+      "spec": {
+        "group": "G2",
+        "sampling": "natural",
+        "k": 5,
+        "threshold": 0.15
+      },
+      "inner_macro": 0.7125794566848855,
+      "gain": 0.044269446159377446,
+      "max_rejected_votes": 0,
+      "equivalents": [
+        0.15
+      ],
+      "reasons": [],
+      "by_subject": {
+        "205_3": {
+          "CSF_recall": 0.0016143911439114866,
+          "GM_recall": 0.00423835139500961,
+          "WM_recall": 0.00014899706351623188,
+          "tissue_recall": 0.0028224980637991948
+        },
+        "17_3": {
+          "CSF_recall": 0.0004973887092762919,
+          "GM_recall": 0.0011867498600774962,
+          "WM_recall": 8.680781617531608e-06,
+          "tissue_recall": 0.0008392540248957081
+        },
+        "5_8": {
+          "CSF_recall": 0.0,
+          "GM_recall": 0.0013184574048363817,
+          "WM_recall": 0.0,
+          "tissue_recall": 0.001170645821886973
+        },
+        "110_3": {
+          "CSF_recall": 0.002432179607109397,
+          "GM_recall": 0.005705168840233865,
+          "WM_recall": 0.0007125969831175416,
+          "tissue_recall": 0.004281477338883066
+        }
+      },
+      "mean_loss": {
+        "CSF_recall": 0.001135989865074294,
+        "GM_recall": 0.003112181875039338,
+        "WM_recall": 0.00021756870706282627,
+        "tissue_recall": 0.0022784688123662356
+      },
+      "worst_loss": {
+        "CSF_recall": 0.002432179607109397,
+        "GM_recall": 0.005705168840233865,
+        "WM_recall": 0.0007125969831175416,
+        "tissue_recall": 0.004281477338883066
+      },
+      "undefined": []
+    },
+    "candidates": [
+      {
+        "spec": null,
+        "inner_macro": 0.6683100105255081,
+        "gain": 0.0,
+        "max_rejected_votes": -1,
+        "equivalents": [
+          null
+        ],
+        "reasons": [],
+        "by_subject": {
+          "205_3": {
+            "CSF_recall": 0.0,
+            "GM_recall": 0.0,
+            "WM_recall": 0.0,
+            "tissue_recall": 0.0
+          },
+          "17_3": {
+            "CSF_recall": 0.0,
+            "GM_recall": 0.0,
+            "WM_recall": 0.0,
+            "tissue_recall": 0.0
+          },
+          "5_8": {
+            "CSF_recall": 0.0,
+            "GM_recall": 0.0,
+            "WM_recall": 0.0,
+            "tissue_recall": 0.0
+          },
+          "110_3": {
+            "CSF_recall": 0.0,
+            "GM_recall": 0.0,
+            "WM_recall": 0.0,
+            "tissue_recall": 0.0
+          }
+        },
+        "mean_loss": {
+          "CSF_recall": 0.0,
+          "GM_recall": 0.0,
+          "WM_recall": 0.0,
+          "tissue_recall": 0.0
+        },
+        "worst_loss": {
+          "CSF_recall": 0.0,
+          "GM_recall": 0.0,
+          "WM_recall": 0.0,
+          "tissue_recall": 0.0
+        },
+        "undefined": []
+      },
+      {
+        "spec": {
+          "group": "G2",
+          "sampling": "natural",
+          "k": 5,
+          "threshold": 0.15
+        },
+        "inner_macro": 0.7125794566848855,
+        "gain": 0.044269446159377446,
+        "max_rejected_votes": 0,
+        "equivalents": [
+          0.15
+        ],
+        "reasons": [],
+        "by_subject": {
+          "205_3": {
+            "CSF_recall": 0.0016143911439114866,
+            "GM_recall": 0.00423835139500961,
+            "WM_recall": 0.00014899706351623188,
+            "tissue_recall": 0.0028224980637991948
+          },
+          "17_3": {
+            "CSF_recall": 0.0004973887092762919,
+            "GM_recall": 0.0011867498600774962,
+            "WM_recall": 8.680781617531608e-06,
+            "tissue_recall": 0.0008392540248957081
+          },
+          "5_8": {
+            "CSF_recall": 0.0,
+            "GM_recall": 0.0013184574048363817,
+            "WM_recall": 0.0,
+            "tissue_recall": 0.001170645821886973
+          },
+          "110_3": {
+            "CSF_recall": 0.002432179607109397,
+            "GM_recall": 0.005705168840233865,
+            "WM_recall": 0.0007125969831175416,
+            "tissue_recall": 0.004281477338883066
+          }
+        },
+        "mean_loss": {
+          "CSF_recall": 0.001135989865074294,
+          "GM_recall": 0.003112181875039338,
+          "WM_recall": 0.00021756870706282627,
+          "tissue_recall": 0.0022784688123662356
+        },
+        "worst_loss": {
+          "CSF_recall": 0.002432179607109397,
+          "GM_recall": 0.005705168840233865,
+          "WM_recall": 0.0007125969831175416,
+          "tissue_recall": 0.004281477338883066
+        },
+        "undefined": []
+      },
+      {
+        "spec": {
+          "group": "G2",
+          "sampling": "natural",
+          "k": 5,
+          "threshold": 0.25
+        },
+        "inner_macro": 0.7306664227466028,
+        "gain": 0.06235641222109467,
+        "max_rejected_votes": 1,
+        "equivalents": [
+          0.25,
+          0.35
+        ],
+        "reasons": [
+          "mean:CSF_recall",
+          "mean:GM_recall"
+        ],
+        "by_subject": {
+          "205_3": {
+            "CSF_recall": 0.018911439114391193,
+            "GM_recall": 0.018360961686244348,
+            "WM_recall": 0.0004904486674075503,
+            "tissue_recall": 0.01232341731775577
+          },
+          "17_3": {
+            "CSF_recall": 0.013429495150460102,
+            "GM_recall": 0.0066851848013100845,
+            "WM_recall": 6.944625294058593e-05,
+            "tissue_recall": 0.00460949061765259
+          },
+          "5_8": {
+            "CSF_recall": 0.0066225165562914245,
+            "GM_recall": 0.007091702707831882,
+            "WM_recall": 0.0002532419333711733,
+            "tissue_recall": 0.005934393886419254
+          },
+          "110_3": {
+            "CSF_recall": 0.023386342376052305,
+            "GM_recall": 0.022517966652184085,
+            "WM_recall": 0.0019313376177949593,
+            "tissue_recall": 0.016610206785270698
+          }
+        },
+        "mean_loss": {
+          "CSF_recall": 0.015587448299298756,
+          "GM_recall": 0.0136639539618926,
+          "WM_recall": 0.0006861186178785672,
+          "tissue_recall": 0.009869377151774578
+        },
+        "worst_loss": {
+          "CSF_recall": 0.023386342376052305,
+          "GM_recall": 0.022517966652184085,
+          "WM_recall": 0.0019313376177949593,
+          "tissue_recall": 0.016610206785270698
+        },
+        "undefined": []
+      },
+      {
+        "spec": {
+          "group": "G2",
+          "sampling": "natural",
+          "k": 5,
+          "threshold": 0.5
+        },
+        "inner_macro": 0.7392623718534637,
+        "gain": 0.07095236132795557,
+        "max_rejected_votes": 2,
+        "equivalents": [
+          0.5
+        ],
+        "reasons": [
+          "mean:CSF_recall",
+          "mean:GM_recall",
+          "mean:tissue_recall",
+          "subject:CSF_recall",
+          "subject:GM_recall"
+        ],
+        "by_subject": {
+          "205_3": {
+            "CSF_recall": 0.07103321033210341,
+            "GM_recall": 0.050393645217445826,
+            "WM_recall": 0.0014775542132023922,
+            "tissue_recall": 0.03470330813722189
+          },
+          "17_3": {
+            "CSF_recall": 0.046008455608057774,
+            "GM_recall": 0.022454965693082585,
+            "WM_recall": 0.00038195439117338914,
+            "tissue_recall": 0.01546213426783094
+          },
+          "5_8": {
+            "CSF_recall": 0.03275460891354931,
+            "GM_recall": 0.020436089774963362,
+            "WM_recall": 0.0017464960922149997,
+            "tissue_recall": 0.01747540082912935
+          },
+          "110_3": {
+            "CSF_recall": 0.09111318989710004,
+            "GM_recall": 0.05953389981410118,
+            "WM_recall": 0.005281209416935884,
+            "tissue_recall": 0.04441001333950656
+          }
+        },
+        "mean_loss": {
+          "CSF_recall": 0.060227366187702636,
+          "GM_recall": 0.03820465012489824,
+          "WM_recall": 0.002221803528381666,
+          "tissue_recall": 0.028012714143422185
+        },
+        "worst_loss": {
+          "CSF_recall": 0.09111318989710004,
+          "GM_recall": 0.05953389981410118,
+          "WM_recall": 0.005281209416935884,
+          "tissue_recall": 0.04441001333950656
+        },
+        "undefined": []
+      }
+    ],
+    "reason": "highest feasible inner Macro-F1"
+  },
+  "3": {
+    "validation": [
+      "2_4",
+      "1_24",
+      "13_3",
+      "7_8"
+    ],
+    "class_support": {
+      "2_4": {
+        "CSF_recall": 3052,
+        "GM_recall": 188962,
+        "WM_recall": 118895,
+        "tissue_recall": 310909
+      },
+      "1_24": {
+        "CSF_recall": 4497,
+        "GM_recall": 192665,
+        "WM_recall": 110623,
+        "tissue_recall": 307785
+      },
+      "13_3": {
+        "CSF_recall": 4818,
+        "GM_recall": 304385,
+        "WM_recall": 194258,
+        "tissue_recall": 503461
+      },
+      "7_8": {
+        "CSF_recall": 4523,
+        "GM_recall": 203306,
+        "WM_recall": 115310,
+        "tissue_recall": 323139
+      }
+    },
+    "old": {
+      "spec": {
+        "group": "G2",
+        "sampling": "natural",
+        "k": 21,
+        "threshold": 0.5
+      },
+      "inner_macro": 0.6024607207133174,
+      "gain": 0.10300991295857964,
+      "max_rejected_votes": 10,
+      "equivalents": [
+        0.5
+      ],
+      "reasons": [
+        "mean:CSF_recall",
+        "mean:GM_recall",
+        "mean:tissue_recall"
+      ],
+      "by_subject": {
+        "2_4": {
+          "CSF_recall": 0.011467889908256867,
+          "GM_recall": 0.03735142515426382,
+          "WM_recall": 0.013768451154379913,
+          "tissue_recall": 0.0328070271365577
+        },
+        "1_24": {
+          "CSF_recall": 0.03313319991105179,
+          "GM_recall": 0.015545117172293788,
+          "WM_recall": 0.00018079422904826448,
+          "tissue_recall": 0.011599005799502904
+        },
+        "13_3": {
+          "CSF_recall": 0.01328352013283518,
+          "GM_recall": 0.013647190236049767,
+          "WM_recall": 0.0014259387000792323,
+          "tissue_recall": 0.009615441911091427
+        },
+        "7_8": {
+          "CSF_recall": 0.005527304886137563,
+          "GM_recall": 0.010629297708872332,
+          "WM_recall": 0.001101378891683269,
+          "tissue_recall": 0.009856439488888591
+        }
+      },
+      "mean_loss": {
+        "CSF_recall": 0.01585297870957035,
+        "GM_recall": 0.019293257567869926,
+        "WM_recall": 0.00411914074379767,
+        "tissue_recall": 0.015969478584010155
+      },
+      "worst_loss": {
+        "CSF_recall": 0.03313319991105179,
+        "GM_recall": 0.03735142515426382,
+        "WM_recall": 0.013768451154379913,
+        "tissue_recall": 0.0328070271365577
+      },
+      "undefined": []
+    },
+    "new": {
+      "spec": {
+        "group": "G2",
+        "sampling": "natural",
+        "k": 21,
+        "threshold": 0.35
+      },
+      "inner_macro": 0.5921180239192586,
+      "gain": 0.0926672161645209,
+      "max_rejected_votes": 7,
+      "equivalents": [
+        0.35
+      ],
+      "reasons": [],
+      "by_subject": {
+        "2_4": {
+          "CSF_recall": 0.001310615989515096,
+          "GM_recall": 0.014690784390512301,
+          "WM_recall": 0.006442659489465485,
+          "tissue_recall": 0.014483337568227395
+        },
+        "1_24": {
+          "CSF_recall": 0.005336891260840526,
+          "GM_recall": 0.004811460306750059,
+          "WM_recall": 7.231769161930579e-05,
+          "tissue_recall": 0.003482950761083292
+        },
+        "13_3": {
+          "CSF_recall": 0.004358655043586512,
+          "GM_recall": 0.002877934195180454,
+          "WM_recall": 0.0004427102101328684,
+          "tissue_recall": 0.0021312475047720048
+        },
+        "7_8": {
+          "CSF_recall": 0.00022109219544552694,
+          "GM_recall": 0.003192232398453565,
+          "WM_recall": 0.00042494146214555606,
+          "tissue_recall": 0.003599070369098123
+        }
+      },
+      "mean_loss": {
+        "CSF_recall": 0.0028068136223469153,
+        "GM_recall": 0.006393102822724095,
+        "WM_recall": 0.001845657213340804,
+        "tissue_recall": 0.005924151550795204
+      },
+      "worst_loss": {
+        "CSF_recall": 0.005336891260840526,
+        "GM_recall": 0.014690784390512301,
+        "WM_recall": 0.006442659489465485,
+        "tissue_recall": 0.014483337568227395
+      },
+      "undefined": []
+    },
+    "candidates": [
+      {
+        "spec": null,
+        "inner_macro": 0.4994508077547377,
+        "gain": 0.0,
+        "max_rejected_votes": -1,
+        "equivalents": [
+          null
+        ],
+        "reasons": [],
+        "by_subject": {
+          "2_4": {
+            "CSF_recall": 0.0,
+            "GM_recall": 0.0,
+            "WM_recall": 0.0,
+            "tissue_recall": 0.0
+          },
+          "1_24": {
+            "CSF_recall": 0.0,
+            "GM_recall": 0.0,
+            "WM_recall": 0.0,
+            "tissue_recall": 0.0
+          },
+          "13_3": {
+            "CSF_recall": 0.0,
+            "GM_recall": 0.0,
+            "WM_recall": 0.0,
+            "tissue_recall": 0.0
+          },
+          "7_8": {
+            "CSF_recall": 0.0,
+            "GM_recall": 0.0,
+            "WM_recall": 0.0,
+            "tissue_recall": 0.0
+          }
+        },
+        "mean_loss": {
+          "CSF_recall": 0.0,
+          "GM_recall": 0.0,
+          "WM_recall": 0.0,
+          "tissue_recall": 0.0
+        },
+        "worst_loss": {
+          "CSF_recall": 0.0,
+          "GM_recall": 0.0,
+          "WM_recall": 0.0,
+          "tissue_recall": 0.0
+        },
+        "undefined": []
+      },
+      {
+        "spec": {
+          "group": "G2",
+          "sampling": "natural",
+          "k": 21,
+          "threshold": 0.15
+        },
+        "inner_macro": 0.5700787996525722,
+        "gain": 0.07062799189783453,
+        "max_rejected_votes": 3,
+        "equivalents": [
+          0.15
+        ],
+        "reasons": [],
+        "by_subject": {
+          "2_4": {
+            "CSF_recall": 0.0,
+            "GM_recall": 0.00286830156327722,
+            "WM_recall": 0.0014550653938348868,
+            "tissue_recall": 0.0036055566098118774
+          },
+          "1_24": {
+            "CSF_recall": 0.00022237046920164927,
+            "GM_recall": 0.00044637064334462906,
+            "WM_recall": 1.8079422904770936e-05,
+            "tissue_recall": 0.00035089429309420606
+          },
+          "13_3": {
+            "CSF_recall": 0.0,
+            "GM_recall": 9.198876422955582e-05,
+            "WM_recall": 5.1477931410914834e-06,
+            "tissue_recall": 5.958753508217285e-05
+          },
+          "7_8": {
+            "CSF_recall": 0.0,
+            "GM_recall": 0.0003049590272790059,
+            "WM_recall": 6.937819790131527e-05,
+            "tissue_recall": 0.000656064418098623
+          }
+        },
+        "mean_loss": {
+          "CSF_recall": 5.559261730041232e-05,
+          "GM_recall": 0.0009279049995326027,
+          "WM_recall": 0.0003869177019455161,
+          "tissue_recall": 0.0011680257140217198
+        },
+        "worst_loss": {
+          "CSF_recall": 0.00022237046920164927,
+          "GM_recall": 0.00286830156327722,
+          "WM_recall": 0.0014550653938348868,
+          "tissue_recall": 0.0036055566098118774
+        },
+        "undefined": []
+      },
+      {
+        "spec": {
+          "group": "G2",
+          "sampling": "natural",
+          "k": 21,
+          "threshold": 0.25
+        },
+        "inner_macro": 0.5823133179716118,
+        "gain": 0.08286251021687407,
+        "max_rejected_votes": 5,
+        "equivalents": [
+          0.25
+        ],
+        "reasons": [],
+        "by_subject": {
+          "2_4": {
+            "CSF_recall": 0.000327653997378774,
+            "GM_recall": 0.007070204591399287,
+            "WM_recall": 0.003111989570629581,
+            "tissue_recall": 0.0077868443821182964
+          },
+          "1_24": {
+            "CSF_recall": 0.002446075161218586,
+            "GM_recall": 0.001686865803337323,
+            "WM_recall": 3.6158845809652895e-05,
+            "tissue_recall": 0.0012638692593855971
+          },
+          "13_3": {
+            "CSF_recall": 0.0014528850145288374,
+            "GM_recall": 0.0007523366788770858,
+            "WM_recall": 9.266027653942466e-05,
+            "tissue_recall": 0.0005501915739253294
+          },
+          "7_8": {
+            "CSF_recall": 0.0,
+            "GM_recall": 0.0011755678632209277,
+            "WM_recall": 0.00013875639580263055,
+            "tissue_recall": 0.00165253961917311
+          }
+        },
+        "mean_loss": {
+          "CSF_recall": 0.0010566535432815494,
+          "GM_recall": 0.002671243734208656,
+          "WM_recall": 0.0008448912721953222,
+          "tissue_recall": 0.0028133612086505833
+        },
+        "worst_loss": {
+          "CSF_recall": 0.002446075161218586,
+          "GM_recall": 0.007070204591399287,
+          "WM_recall": 0.003111989570629581,
+          "tissue_recall": 0.0077868443821182964
+        },
+        "undefined": []
+      },
+      {
+        "spec": {
+          "group": "G2",
+          "sampling": "natural",
+          "k": 21,
+          "threshold": 0.35
+        },
+        "inner_macro": 0.5921180239192586,
+        "gain": 0.0926672161645209,
+        "max_rejected_votes": 7,
+        "equivalents": [
+          0.35
+        ],
+        "reasons": [],
+        "by_subject": {
+          "2_4": {
+            "CSF_recall": 0.001310615989515096,
+            "GM_recall": 0.014690784390512301,
+            "WM_recall": 0.006442659489465485,
+            "tissue_recall": 0.014483337568227395
+          },
+          "1_24": {
+            "CSF_recall": 0.005336891260840526,
+            "GM_recall": 0.004811460306750059,
+            "WM_recall": 7.231769161930579e-05,
+            "tissue_recall": 0.003482950761083292
+          },
+          "13_3": {
+            "CSF_recall": 0.004358655043586512,
+            "GM_recall": 0.002877934195180454,
+            "WM_recall": 0.0004427102101328684,
+            "tissue_recall": 0.0021312475047720048
+          },
+          "7_8": {
+            "CSF_recall": 0.00022109219544552694,
+            "GM_recall": 0.003192232398453565,
+            "WM_recall": 0.00042494146214555606,
+            "tissue_recall": 0.003599070369098123
+          }
+        },
+        "mean_loss": {
+          "CSF_recall": 0.0028068136223469153,
+          "GM_recall": 0.006393102822724095,
+          "WM_recall": 0.001845657213340804,
+          "tissue_recall": 0.005924151550795204
+        },
+        "worst_loss": {
+          "CSF_recall": 0.005336891260840526,
+          "GM_recall": 0.014690784390512301,
+          "WM_recall": 0.006442659489465485,
+          "tissue_recall": 0.014483337568227395
+        },
+        "undefined": []
+      },
+      {
+        "spec": {
+          "group": "G2",
+          "sampling": "natural",
+          "k": 21,
+          "threshold": 0.5
+        },
+        "inner_macro": 0.6024607207133174,
+        "gain": 0.10300991295857964,
+        "max_rejected_votes": 10,
+        "equivalents": [
+          0.5
+        ],
+        "reasons": [
+          "mean:CSF_recall",
+          "mean:GM_recall",
+          "mean:tissue_recall"
+        ],
+        "by_subject": {
+          "2_4": {
+            "CSF_recall": 0.011467889908256867,
+            "GM_recall": 0.03735142515426382,
+            "WM_recall": 0.013768451154379913,
+            "tissue_recall": 0.0328070271365577
+          },
+          "1_24": {
+            "CSF_recall": 0.03313319991105179,
+            "GM_recall": 0.015545117172293788,
+            "WM_recall": 0.00018079422904826448,
+            "tissue_recall": 0.011599005799502904
+          },
+          "13_3": {
+            "CSF_recall": 0.01328352013283518,
+            "GM_recall": 0.013647190236049767,
+            "WM_recall": 0.0014259387000792323,
+            "tissue_recall": 0.009615441911091427
+          },
+          "7_8": {
+            "CSF_recall": 0.005527304886137563,
+            "GM_recall": 0.010629297708872332,
+            "WM_recall": 0.001101378891683269,
+            "tissue_recall": 0.009856439488888591
+          }
+        },
+        "mean_loss": {
+          "CSF_recall": 0.01585297870957035,
+          "GM_recall": 0.019293257567869926,
+          "WM_recall": 0.00411914074379767,
+          "tissue_recall": 0.015969478584010155
+        },
+        "worst_loss": {
+          "CSF_recall": 0.03313319991105179,
+          "GM_recall": 0.03735142515426382,
+          "WM_recall": 0.013768451154379913,
+          "tissue_recall": 0.0328070271365577
+        },
+        "undefined": []
+      }
+    ],
+    "reason": "highest feasible inner Macro-F1"
+  },
+  "4": {
+    "validation": [
+      "191_3",
+      "6_10",
+      "16_3",
+      "112_2"
+    ],
+    "class_support": {
+      "191_3": {
+        "CSF_recall": 3464,
+        "GM_recall": 235741,
+        "WM_recall": 138139,
+        "tissue_recall": 377344
+      },
+      "6_10": {
+        "CSF_recall": 7228,
+        "GM_recall": 216065,
+        "WM_recall": 133265,
+        "tissue_recall": 356558
+      },
+      "16_3": {
+        "CSF_recall": 4370,
+        "GM_recall": 186204,
+        "WM_recall": 103323,
+        "tissue_recall": 293897
+      },
+      "112_2": {
+        "CSF_recall": 5212,
+        "GM_recall": 241083,
+        "WM_recall": 135715,
+        "tissue_recall": 382010
+      }
+    },
+    "old": {
+      "spec": {
+        "group": "G2",
+        "sampling": "natural",
+        "k": 21,
+        "threshold": 0.35
+      },
+      "inner_macro": 0.6819360709529002,
+      "gain": 0.05543543199432388,
+      "max_rejected_votes": 7,
+      "equivalents": [
+        0.35
+      ],
+      "reasons": [
+        "mean:CSF_recall",
+        "mean:GM_recall",
+        "mean:tissue_recall"
+      ],
+      "by_subject": {
+        "191_3": {
+          "CSF_recall": 0.020207852193995457,
+          "GM_recall": 0.03585714831107023,
+          "WM_recall": 0.0010786237051085834,
+          "tissue_recall": 0.024624745590230646
+        },
+        "6_10": {
+          "CSF_recall": 0.0011068068622025473,
+          "GM_recall": 0.0037396153935158605,
+          "WM_recall": 0.001125576858139743,
+          "tissue_recall": 0.003530982336674593
+        },
+        "16_3": {
+          "CSF_recall": 0.0,
+          "GM_recall": 0.0018366952374815337,
+          "WM_recall": 2.903516158070385e-05,
+          "tissue_recall": 0.0012657495653239925
+        },
+        "112_2": {
+          "CSF_recall": 0.040675364543361514,
+          "GM_recall": 0.017968915269844787,
+          "WM_recall": 0.0005157867590170895,
+          "tissue_recall": 0.012819036150886087
+        }
+      },
+      "mean_loss": {
+        "CSF_recall": 0.01549750589988988,
+        "GM_recall": 0.014850593552978103,
+        "WM_recall": 0.0006872556209615299,
+        "tissue_recall": 0.01056012841077883
+      },
+      "worst_loss": {
+        "CSF_recall": 0.040675364543361514,
+        "GM_recall": 0.03585714831107023,
+        "WM_recall": 0.001125576858139743,
+        "tissue_recall": 0.024624745590230646
+      },
+      "undefined": []
+    },
+    "new": {
+      "spec": {
+        "group": "G2",
+        "sampling": "natural",
+        "k": 21,
+        "threshold": 0.25
+      },
+      "inner_macro": 0.6730533386090923,
+      "gain": 0.046552699650516005,
+      "max_rejected_votes": 5,
+      "equivalents": [
+        0.25
+      ],
+      "reasons": [],
+      "by_subject": {
+        "191_3": {
+          "CSF_recall": 0.00721709006928406,
+          "GM_recall": 0.015720642569599708,
+          "WM_recall": 0.0004343451161511469,
+          "tissue_recall": 0.01087071743554946
+        },
+        "6_10": {
+          "CSF_recall": 0.0,
+          "GM_recall": 0.001231111008261343,
+          "WM_recall": 0.0004502307432558972,
+          "tissue_recall": 0.0011302508988719762
+        },
+        "16_3": {
+          "CSF_recall": 0.0,
+          "GM_recall": 0.0005316749371657714,
+          "WM_recall": 9.67838719356795e-06,
+          "tissue_recall": 0.00035046291728058065
+        },
+        "112_2": {
+          "CSF_recall": 0.017075978511128187,
+          "GM_recall": 0.006545463595525214,
+          "WM_recall": 0.0001252624986184392,
+          "tissue_recall": 0.0047093008036439565
+        }
+      },
+      "mean_loss": {
+        "CSF_recall": 0.006073267145103062,
+        "GM_recall": 0.006007223027638009,
+        "WM_recall": 0.0002548791863047628,
+        "tissue_recall": 0.004265183013836493
+      },
+      "worst_loss": {
+        "CSF_recall": 0.017075978511128187,
+        "GM_recall": 0.015720642569599708,
+        "WM_recall": 0.0004502307432558972,
+        "tissue_recall": 0.01087071743554946
+      },
+      "undefined": []
+    },
+    "candidates": [
+      {
+        "spec": null,
+        "inner_macro": 0.6265006389585763,
+        "gain": 0.0,
+        "max_rejected_votes": -1,
+        "equivalents": [
+          null
+        ],
+        "reasons": [],
+        "by_subject": {
+          "191_3": {
+            "CSF_recall": 0.0,
+            "GM_recall": 0.0,
+            "WM_recall": 0.0,
+            "tissue_recall": 0.0
+          },
+          "6_10": {
+            "CSF_recall": 0.0,
+            "GM_recall": 0.0,
+            "WM_recall": 0.0,
+            "tissue_recall": 0.0
+          },
+          "16_3": {
+            "CSF_recall": 0.0,
+            "GM_recall": 0.0,
+            "WM_recall": 0.0,
+            "tissue_recall": 0.0
+          },
+          "112_2": {
+            "CSF_recall": 0.0,
+            "GM_recall": 0.0,
+            "WM_recall": 0.0,
+            "tissue_recall": 0.0
+          }
+        },
+        "mean_loss": {
+          "CSF_recall": 0.0,
+          "GM_recall": 0.0,
+          "WM_recall": 0.0,
+          "tissue_recall": 0.0
+        },
+        "worst_loss": {
+          "CSF_recall": 0.0,
+          "GM_recall": 0.0,
+          "WM_recall": 0.0,
+          "tissue_recall": 0.0
+        },
+        "undefined": []
+      },
+      {
+        "spec": {
+          "group": "G2",
+          "sampling": "natural",
+          "k": 21,
+          "threshold": 0.15
+        },
+        "inner_macro": 0.6645962434778715,
+        "gain": 0.03809560451929517,
+        "max_rejected_votes": 3,
+        "equivalents": [
+          0.15
+        ],
+        "reasons": [],
+        "by_subject": {
+          "191_3": {
+            "CSF_recall": 0.0011547344110854896,
+            "GM_recall": 0.005688446218519494,
+            "WM_recall": 5.7912682153493655e-05,
+            "tissue_recall": 0.0038929994911804933
+          },
+          "6_10": {
+            "CSF_recall": 0.0,
+            "GM_recall": 0.00033786129174084856,
+            "WM_recall": 0.00010505384009296126,
+            "tissue_recall": 0.00024680416650313397
+          },
+          "16_3": {
+            "CSF_recall": 0.0,
+            "GM_recall": 8.592726257228289e-05,
+            "WM_recall": 0.0,
+            "tissue_recall": 6.12459467093096e-05
+          },
+          "112_2": {
+            "CSF_recall": 0.005372217958557246,
+            "GM_recall": 0.0020698265742503663,
+            "WM_recall": 2.947352908666545e-05,
+            "tissue_recall": 0.0014737834088113244
+          }
+        },
+        "mean_loss": {
+          "CSF_recall": 0.001631738092410684,
+          "GM_recall": 0.002045515336770748,
+          "WM_recall": 4.811001283328009e-05,
+          "tissue_recall": 0.0014187082533010653
+        },
+        "worst_loss": {
+          "CSF_recall": 0.005372217958557246,
+          "GM_recall": 0.005688446218519494,
+          "WM_recall": 0.00010505384009296126,
+          "tissue_recall": 0.0038929994911804933
+        },
+        "undefined": []
+      },
+      {
+        "spec": {
+          "group": "G2",
+          "sampling": "natural",
+          "k": 21,
+          "threshold": 0.25
+        },
+        "inner_macro": 0.6730533386090923,
+        "gain": 0.046552699650516005,
+        "max_rejected_votes": 5,
+        "equivalents": [
+          0.25
+        ],
+        "reasons": [],
+        "by_subject": {
+          "191_3": {
+            "CSF_recall": 0.00721709006928406,
+            "GM_recall": 0.015720642569599708,
+            "WM_recall": 0.0004343451161511469,
+            "tissue_recall": 0.01087071743554946
+          },
+          "6_10": {
+            "CSF_recall": 0.0,
+            "GM_recall": 0.001231111008261343,
+            "WM_recall": 0.0004502307432558972,
+            "tissue_recall": 0.0011302508988719762
+          },
+          "16_3": {
+            "CSF_recall": 0.0,
+            "GM_recall": 0.0005316749371657714,
+            "WM_recall": 9.67838719356795e-06,
+            "tissue_recall": 0.00035046291728058065
+          },
+          "112_2": {
+            "CSF_recall": 0.017075978511128187,
+            "GM_recall": 0.006545463595525214,
+            "WM_recall": 0.0001252624986184392,
+            "tissue_recall": 0.0047093008036439565
+          }
+        },
+        "mean_loss": {
+          "CSF_recall": 0.006073267145103062,
+          "GM_recall": 0.006007223027638009,
+          "WM_recall": 0.0002548791863047628,
+          "tissue_recall": 0.004265183013836493
+        },
+        "worst_loss": {
+          "CSF_recall": 0.017075978511128187,
+          "GM_recall": 0.015720642569599708,
+          "WM_recall": 0.0004502307432558972,
+          "tissue_recall": 0.01087071743554946
+        },
+        "undefined": []
+      },
+      {
+        "spec": {
+          "group": "G2",
+          "sampling": "natural",
+          "k": 21,
+          "threshold": 0.35
+        },
+        "inner_macro": 0.6819360709529002,
+        "gain": 0.05543543199432388,
+        "max_rejected_votes": 7,
+        "equivalents": [
+          0.35
+        ],
+        "reasons": [
+          "mean:CSF_recall",
+          "mean:GM_recall",
+          "mean:tissue_recall"
+        ],
+        "by_subject": {
+          "191_3": {
+            "CSF_recall": 0.020207852193995457,
+            "GM_recall": 0.03585714831107023,
+            "WM_recall": 0.0010786237051085834,
+            "tissue_recall": 0.024624745590230646
+          },
+          "6_10": {
+            "CSF_recall": 0.0011068068622025473,
+            "GM_recall": 0.0037396153935158605,
+            "WM_recall": 0.001125576858139743,
+            "tissue_recall": 0.003530982336674593
+          },
+          "16_3": {
+            "CSF_recall": 0.0,
+            "GM_recall": 0.0018366952374815337,
+            "WM_recall": 2.903516158070385e-05,
+            "tissue_recall": 0.0012657495653239925
+          },
+          "112_2": {
+            "CSF_recall": 0.040675364543361514,
+            "GM_recall": 0.017968915269844787,
+            "WM_recall": 0.0005157867590170895,
+            "tissue_recall": 0.012819036150886087
+          }
+        },
+        "mean_loss": {
+          "CSF_recall": 0.01549750589988988,
+          "GM_recall": 0.014850593552978103,
+          "WM_recall": 0.0006872556209615299,
+          "tissue_recall": 0.01056012841077883
+        },
+        "worst_loss": {
+          "CSF_recall": 0.040675364543361514,
+          "GM_recall": 0.03585714831107023,
+          "WM_recall": 0.001125576858139743,
+          "tissue_recall": 0.024624745590230646
+        },
+        "undefined": []
+      },
+      {
+        "spec": {
+          "group": "G2",
+          "sampling": "natural",
+          "k": 21,
+          "threshold": 0.5
+        },
+        "inner_macro": 0.6845430108494729,
+        "gain": 0.05804237189089656,
+        "max_rejected_votes": 10,
+        "equivalents": [
+          0.5
+        ],
+        "reasons": [
+          "mean:CSF_recall",
+          "mean:GM_recall",
+          "mean:tissue_recall",
+          "subject:CSF_recall",
+          "subject:GM_recall",
+          "subject:tissue_recall"
+        ],
+        "by_subject": {
+          "191_3": {
+            "CSF_recall": 0.06495381062355665,
+            "GM_recall": 0.09512134079349799,
+            "WM_recall": 0.0026277879527142334,
+            "tissue_recall": 0.06407681054952508
+          },
+          "6_10": {
+            "CSF_recall": 0.07180409518539022,
+            "GM_recall": 0.012662856084974417,
+            "WM_recall": 0.003917007466326394,
+            "tissue_recall": 0.014028573191458338
+          },
+          "16_3": {
+            "CSF_recall": 0.008466819221967958,
+            "GM_recall": 0.008109385405254521,
+            "WM_recall": 0.00015485419509692067,
+            "tissue_recall": 0.0057401062276920545
+          },
+          "112_2": {
+            "CSF_recall": 0.10629316960859558,
+            "GM_recall": 0.056540693454121604,
+            "WM_recall": 0.0019968315956231386,
+            "tissue_recall": 0.04003821889479331
+          }
+        },
+        "mean_loss": {
+          "CSF_recall": 0.0628794736598776,
+          "GM_recall": 0.04310856893446213,
+          "WM_recall": 0.0021741203024401717,
+          "tissue_recall": 0.030970927215867194
+        },
+        "worst_loss": {
+          "CSF_recall": 0.10629316960859558,
+          "GM_recall": 0.09512134079349799,
+          "WM_recall": 0.003917007466326394,
+          "tissue_recall": 0.06407681054952508
+        },
+        "undefined": []
+      }
+    ],
+    "reason": "highest feasible inner Macro-F1"
+  }
+}
