@@ -1,0 +1,6 @@
+﻿{
+ "source_run": "938375f4829c",
+ "thresholds": [0.15, 0.25, 0.35, 0.50],
+ "mean_tolerance": 0.01,
+ "subject_tolerance": 0.05
+}

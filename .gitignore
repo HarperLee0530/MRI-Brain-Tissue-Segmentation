@@ -47,3 +47,8 @@ desktop.ini
 /results/v4/smoke/
 /results/v4/LATEST_SMOKE.txt
 /results/v4/**/local_gate_segmentation.png
+
+# V4.1 local-only rehearsal artifacts
+/results/v4_1/smoke/
+/results/v4_1/replay/
+/results/v4_1/LATEST_SMOKE.txt
