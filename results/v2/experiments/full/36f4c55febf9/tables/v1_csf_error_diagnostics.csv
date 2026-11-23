@@ -1,0 +1,3 @@
+algorithm,csf_voxels,false_negatives,false_negative_rate,to_other_fraction,to_GM_fraction,to_WM_fraction,boundary_error_rate,interior_error_rate,boundary_share_of_errors,note
+KMeans,118860,30324,0.25512367491166077,0.0007824331145885916,0.22713276123170117,0.027208480565371024,0.36848404970681586,0.0657244292647852,0.9035417491096162,"V1 raw-baseline diagnostic, pooled counts, not subject-mean performance or optimization input"
+KNN,118860,78533,0.6607184923439341,0.0007824331145885916,0.6318273599192327,0.02810869931011274,0.8164102426166012,0.4005932051051591,0.7729871518979282,"V1 raw-baseline diagnostic, pooled counts, not subject-mean performance or optimization input"

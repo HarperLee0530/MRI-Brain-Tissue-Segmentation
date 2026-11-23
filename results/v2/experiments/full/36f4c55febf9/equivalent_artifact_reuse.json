@@ -1,0 +1,87 @@
+{
+  "scope": "Within identical V2 run/config/folds only",
+  "feature_equivalence": "Checked on actual MRI; A matches baseline exactly, C matches raw voxel-SD exactly",
+  "models": [
+    {
+      "source": "results\\v2\\experiments\\full\\36f4c55febf9\\models\\f0_KMeans_baseline.joblib",
+      "target": "results\\v2\\experiments\\full\\36f4c55febf9\\models\\f0_KMeans_A.joblib"
+    },
+    {
+      "source": "results\\v2\\experiments\\full\\36f4c55febf9\\models\\f0_KNN_baseline.joblib",
+      "target": "results\\v2\\experiments\\full\\36f4c55febf9\\models\\f0_KNN_A.joblib"
+    },
+    {
+      "source": "results\\v2\\experiments\\full\\36f4c55febf9\\models\\f1_KMeans_baseline.joblib",
+      "target": "results\\v2\\experiments\\full\\36f4c55febf9\\models\\f1_KMeans_A.joblib"
+    },
+    {
+      "source": "results\\v2\\experiments\\full\\36f4c55febf9\\models\\f1_KNN_baseline.joblib",
+      "target": "results\\v2\\experiments\\full\\36f4c55febf9\\models\\f1_KNN_A.joblib"
+    },
+    {
+      "source": "results\\v2\\experiments\\full\\36f4c55febf9\\models\\f2_KMeans_baseline.joblib",
+      "target": "results\\v2\\experiments\\full\\36f4c55febf9\\models\\f2_KMeans_A.joblib"
+    },
+    {
+      "source": "results\\v2\\experiments\\full\\36f4c55febf9\\models\\f2_KNN_baseline.joblib",
+      "target": "results\\v2\\experiments\\full\\36f4c55febf9\\models\\f2_KNN_A.joblib"
+    },
+    {
+      "source": "results\\v2\\experiments\\full\\36f4c55febf9\\models\\f3_KMeans_baseline.joblib",
+      "target": "results\\v2\\experiments\\full\\36f4c55febf9\\models\\f3_KMeans_A.joblib"
+    },
+    {
+      "source": "results\\v2\\experiments\\full\\36f4c55febf9\\models\\f3_KNN_baseline.joblib",
+      "target": "results\\v2\\experiments\\full\\36f4c55febf9\\models\\f3_KNN_A.joblib"
+    },
+    {
+      "source": "results\\v2\\experiments\\full\\36f4c55febf9\\models\\f4_KMeans_baseline.joblib",
+      "target": "results\\v2\\experiments\\full\\36f4c55febf9\\models\\f4_KMeans_A.joblib"
+    },
+    {
+      "source": "results\\v2\\experiments\\full\\36f4c55febf9\\models\\f4_KNN_baseline.joblib",
+      "target": "results\\v2\\experiments\\full\\36f4c55febf9\\models\\f4_KNN_A.joblib"
+    },
+    {
+      "source": "results\\v2\\experiments\\full\\36f4c55febf9\\models\\f0_KMeans_std_voxel.joblib",
+      "target": "results\\v2\\experiments\\full\\36f4c55febf9\\models\\f0_KMeans_C.joblib"
+    },
+    {
+      "source": "results\\v2\\experiments\\full\\36f4c55febf9\\models\\f0_KNN_std_voxel.joblib",
+      "target": "results\\v2\\experiments\\full\\36f4c55febf9\\models\\f0_KNN_C.joblib"
+    },
+    {
+      "source": "results\\v2\\experiments\\full\\36f4c55febf9\\models\\f1_KMeans_std_voxel.joblib",
+      "target": "results\\v2\\experiments\\full\\36f4c55febf9\\models\\f1_KMeans_C.joblib"
+    },
+    {
+      "source": "results\\v2\\experiments\\full\\36f4c55febf9\\models\\f1_KNN_std_voxel.joblib",
+      "target": "results\\v2\\experiments\\full\\36f4c55febf9\\models\\f1_KNN_C.joblib"
+    },
+    {
+      "source": "results\\v2\\experiments\\full\\36f4c55febf9\\models\\f2_KMeans_std_voxel.joblib",
+      "target": "results\\v2\\experiments\\full\\36f4c55febf9\\models\\f2_KMeans_C.joblib"
+    },
+    {
+      "source": "results\\v2\\experiments\\full\\36f4c55febf9\\models\\f2_KNN_std_voxel.joblib",
+      "target": "results\\v2\\experiments\\full\\36f4c55febf9\\models\\f2_KNN_C.joblib"
+    },
+    {
+      "source": "results\\v2\\experiments\\full\\36f4c55febf9\\models\\f3_KMeans_std_voxel.joblib",
+      "target": "results\\v2\\experiments\\full\\36f4c55febf9\\models\\f3_KMeans_C.joblib"
+    },
+    {
+      "source": "results\\v2\\experiments\\full\\36f4c55febf9\\models\\f3_KNN_std_voxel.joblib",
+      "target": "results\\v2\\experiments\\full\\36f4c55febf9\\models\\f3_KNN_C.joblib"
+    },
+    {
+      "source": "results\\v2\\experiments\\full\\36f4c55febf9\\models\\f4_KMeans_std_voxel.joblib",
+      "target": "results\\v2\\experiments\\full\\36f4c55febf9\\models\\f4_KMeans_C.joblib"
+    },
+    {
+      "source": "results\\v2\\experiments\\full\\36f4c55febf9\\models\\f4_KNN_std_voxel.joblib",
+      "target": "results\\v2\\experiments\\full\\36f4c55febf9\\models\\f4_KNN_C.joblib"
+    }
+  ],
+  "helper_sha256": "df1aac2dda40d88ef9ae2a9d892477fc3819ce561584e149daa33d606f056463"
+}

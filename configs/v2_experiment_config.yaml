@@ -1,0 +1,16 @@
+seed: 4043
+metric_version: full4_tissue_macro_v2
+full:
+  train_voxels_per_subject: 3000
+  validation_subjects: 4
+  folds: 5
+smoke:
+  train_voxels_per_subject: 600
+  validation_subjects: 1
+  folds: 2
+knn_neighbors: [3, 5, 11]
+sigma_mm: [0.7, 1.2, 1.8]
+noise_levels: [0.0, 0.03, 0.05]
+batch_size: 20000
+threads: 2
+combination_rule: positive_inner_validation_delta_only_max_two_factors

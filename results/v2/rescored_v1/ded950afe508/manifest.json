@@ -1,0 +1,199 @@
+{
+  "status": "rescored_not_retrained",
+  "metric_version": "full4_tissue_macro_v2",
+  "metric_sha256": "ded950afe508c4a1bd92c7a92a2817c6ec03e388ff9e6ae072371806ddfbb07a",
+  "source_run": "results\\full\\db7ef88cac23",
+  "evaluation": "Every voxel in the valid published MRI volume",
+  "background_fpr_denominator": "All voxels whose true class is Other",
+  "contamination_denominator": "All voxels predicted as any tissue",
+  "source_manifest": {
+    "mode": "full",
+    "run_id": "db7ef88cac23",
+    "config": {
+      "seed": 4043,
+      "full": {
+        "n_splits": 5,
+        "max_subjects": 20,
+        "train_voxels_per_subject": 12000,
+        "validation_voxels_per_subject": 30000,
+        "test_voxel_cap": null,
+        "knn_neighbors": [
+          3,
+          5,
+          11
+        ],
+        "sigma_mm": [
+          0.7,
+          1.2,
+          1.8
+        ]
+      },
+      "smoke": {
+        "n_splits": 2,
+        "max_subjects": 4,
+        "train_voxels_per_subject": 1500,
+        "validation_voxels_per_subject": 2000,
+        "test_voxel_cap": 5000,
+        "knn_neighbors": [
+          3,
+          5
+        ],
+        "sigma_mm": [
+          0.7,
+          1.2
+        ]
+      },
+      "noise_levels": [
+        0.0,
+        0.03,
+        0.05
+      ],
+      "batch_size": 20000,
+      "n_threads": 2
+    },
+    "folds": [
+      {
+        "fold": 0,
+        "train": [
+          "110_3",
+          "112_2",
+          "12_3",
+          "13_3",
+          "15_3",
+          "16_3",
+          "17_3",
+          "191_3",
+          "1_24",
+          "202_3",
+          "205_3",
+          "2_4",
+          "4_8",
+          "5_8",
+          "7_8",
+          "8_4"
+        ],
+        "test": [
+          "100_23",
+          "111_2",
+          "11_3",
+          "6_10"
+        ]
+      },
+      {
+        "fold": 1,
+        "train": [
+          "100_23",
+          "110_3",
+          "111_2",
+          "11_3",
+          "12_3",
+          "13_3",
+          "16_3",
+          "17_3",
+          "202_3",
+          "205_3",
+          "2_4",
+          "4_8",
+          "5_8",
+          "6_10",
+          "7_8",
+          "8_4"
+        ],
+        "test": [
+          "112_2",
+          "15_3",
+          "191_3",
+          "1_24"
+        ]
+      },
+      {
+        "fold": 2,
+        "train": [
+          "100_23",
+          "110_3",
+          "111_2",
+          "112_2",
+          "11_3",
+          "12_3",
+          "15_3",
+          "17_3",
+          "191_3",
+          "1_24",
+          "202_3",
+          "205_3",
+          "4_8",
+          "5_8",
+          "6_10",
+          "8_4"
+        ],
+        "test": [
+          "13_3",
+          "16_3",
+          "2_4",
+          "7_8"
+        ]
+      },
+      {
+        "fold": 3,
+        "train": [
+          "100_23",
+          "110_3",
+          "111_2",
+          "112_2",
+          "11_3",
+          "13_3",
+          "15_3",
+          "16_3",
+          "191_3",
+          "1_24",
+          "202_3",
+          "205_3",
+          "2_4",
+          "5_8",
+          "6_10",
+          "7_8"
+        ],
+        "test": [
+          "12_3",
+          "17_3",
+          "4_8",
+          "8_4"
+        ]
+      },
+      {
+        "fold": 4,
+        "train": [
+          "100_23",
+          "111_2",
+          "112_2",
+          "11_3",
+          "12_3",
+          "13_3",
+          "15_3",
+          "16_3",
+          "17_3",
+          "191_3",
+          "1_24",
+          "2_4",
+          "4_8",
+          "6_10",
+          "7_8",
+          "8_4"
+        ],
+        "test": [
+          "110_3",
+          "202_3",
+          "205_3",
+          "5_8"
+        ]
+      }
+    ],
+    "source_fingerprint": "4f1bad164126095208bf14543000a04ee997b8be91f775ad797972f298e8682b",
+    "smoke_warning": "",
+    "foreground": "MRI-only Otsu, fixed 4mm opening, largest component, dilation, closing and hole filling; no test labels",
+    "evaluation": "Annotated tissue only; background predictions are false negatives; smoke uses capped scoring points",
+    "noise": "Additive Gaussian, SD=level*(P99-P1) of clean MRI foreground; no clipping; fixed mask and reference",
+    "sampling": "Uniform MRI foreground sampling per training subject; KNN retains annotated samples; KMeans fits all sampled candidates",
+    "thread_limit": 2
+  }
+}

@@ -37,3 +37,4 @@ secrets.json
 .DS_Store
 Thumbs.db
 desktop.ini
+!/results/v2/experiments/full/36f4c55febf9/final_pytest.log

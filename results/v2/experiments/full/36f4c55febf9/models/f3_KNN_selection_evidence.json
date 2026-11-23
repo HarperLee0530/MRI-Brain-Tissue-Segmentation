@@ -1,0 +1,21 @@
+{
+  "finalists": [
+    {
+      "method": "baseline",
+      "score": 0.38147257570322385
+    },
+    {
+      "method": "spatial",
+      "score": 0.4508893051530146
+    },
+    {
+      "method": "std_large",
+      "score": 0.4108520093215814
+    },
+    {
+      "method": "combination_spatial_weighted",
+      "score": 0.450367434249839
+    }
+  ],
+  "selected": "spatial"
+}

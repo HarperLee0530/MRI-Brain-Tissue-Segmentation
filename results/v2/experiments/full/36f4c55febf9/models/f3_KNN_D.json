@@ -1,0 +1,135 @@
+{
+  "train_subjects": [
+    "100_23",
+    "110_3",
+    "111_2",
+    "112_2",
+    "11_3",
+    "13_3",
+    "15_3",
+    "16_3",
+    "191_3",
+    "1_24",
+    "202_3",
+    "205_3",
+    "2_4",
+    "5_8",
+    "6_10",
+    "7_8"
+  ],
+  "sample_counts": [
+    0,
+    473,
+    20265,
+    12269
+  ],
+  "train_seconds": 18.603481900001498,
+  "scaler_mean": [
+    132.05718896837357,
+    12.955749744216051
+  ],
+  "scaler_scale": [
+    36.377616679458086,
+    8.831246285760054
+  ],
+  "scaled_variance": [
+    0.9999964237213135,
+    1.0000004768371582
+  ],
+  "features": 2,
+  "spec": {
+    "normalization": "none",
+    "weights": "uniform",
+    "features": "std_voxel",
+    "sampling": "original",
+    "other": false,
+    "mask_radius": 4.0,
+    "radius_mm": 1.5,
+    "group": "D",
+    "algorithm": "KNN"
+  },
+  "method": "D",
+  "algorithm": "KNN",
+  "fold": 3,
+  "selection": {
+    "k": 11,
+    "sigma": 0.7,
+    "validation_macro_f1": 0.3801449546967033
+  },
+  "tuning": {
+    "inner_train": [
+      "110_3",
+      "6_10",
+      "191_3",
+      "11_3",
+      "202_3",
+      "15_3",
+      "111_2",
+      "5_8",
+      "100_23",
+      "112_2",
+      "16_3",
+      "205_3"
+    ],
+    "validation_subjects": [
+      "2_4",
+      "1_24",
+      "13_3",
+      "7_8"
+    ],
+    "trials": [
+      {
+        "k": 3,
+        "sigma": 0.7,
+        "validation_macro_f1": 0.37075763418735214
+      },
+      {
+        "k": 5,
+        "sigma": 0.7,
+        "validation_macro_f1": 0.37717729673405165
+      },
+      {
+        "k": 11,
+        "sigma": 0.7,
+        "validation_macro_f1": 0.3801449546967033
+      },
+      {
+        "k": 3,
+        "sigma": 1.2,
+        "validation_macro_f1": 0.35926733542641864
+      },
+      {
+        "k": 5,
+        "sigma": 1.2,
+        "validation_macro_f1": 0.3634141352012666
+      },
+      {
+        "k": 11,
+        "sigma": 1.2,
+        "validation_macro_f1": 0.36521526267802074
+      },
+      {
+        "k": 3,
+        "sigma": 1.8,
+        "validation_macro_f1": 0.3428784534628038
+      },
+      {
+        "k": 5,
+        "sigma": 1.8,
+        "validation_macro_f1": 0.34625758807677065
+      },
+      {
+        "k": 11,
+        "sigma": 1.8,
+        "validation_macro_f1": 0.35024132255984025
+      }
+    ],
+    "tuning_seconds": 81.29898930000127
+  },
+  "test_subjects": [
+    "12_3",
+    "17_3",
+    "4_8",
+    "8_4"
+  ]
+}

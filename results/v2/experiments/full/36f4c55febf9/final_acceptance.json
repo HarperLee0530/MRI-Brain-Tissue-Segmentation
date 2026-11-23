@@ -1,0 +1,14 @@
+{
+  "run_id": "36f4c55febf9",
+  "metric_version": "full4_tissue_macro_v2",
+  "scientific_fingerprint": "passed",
+  "frozen_source_files": 45,
+  "legacy_preserved_files": 36,
+  "unit_tests": "30 passed",
+  "formal_records": 1020,
+  "smoke_records": 204,
+  "checkpoint_recovery": "passed",
+  "unchanged_recovery_artifacts": 230,
+  "original_v1_predictions": "preserved; rescored separately",
+  "full_phase_acceptance": "all three passed"
+}

@@ -1,0 +1,7 @@
+algorithm,method,reference,n_subjects,paired_mean_delta,ci95_low,ci95_high,interpretation
+KMeans,B,A,20,-0.00165790524992186,-0.0037610370428494185,0.0004288776850057977,"descriptive subject bootstrap; exploratory, not multiplicity-adjusted significance"
+KMeans,C,A,20,-0.0965011703152641,-0.1671937244976278,-0.020382628371650367,"descriptive subject bootstrap; exploratory, not multiplicity-adjusted significance"
+KMeans,D,A,20,-0.10070658173184052,-0.17047202261689057,-0.024452356270065534,"descriptive subject bootstrap; exploratory, not multiplicity-adjusted significance"
+KNN,B,A,20,-0.028839480951409795,-0.060958837342998964,-0.000171026590329626,"descriptive subject bootstrap; exploratory, not multiplicity-adjusted significance"
+KNN,C,A,20,0.0070807820990040505,-0.02120739832957183,0.034601697270727066,"descriptive subject bootstrap; exploratory, not multiplicity-adjusted significance"
+KNN,D,A,20,-0.004249984191460425,-0.03367887696313543,0.023285464932814352,"descriptive subject bootstrap; exploratory, not multiplicity-adjusted significance"

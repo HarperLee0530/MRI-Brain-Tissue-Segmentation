@@ -1,0 +1,17 @@
+[
+  {
+    "subject": "2_4",
+    "criterion": "Lowest baseline F1",
+    "score": 0.23011946759478283
+  },
+  {
+    "subject": "12_3",
+    "criterion": "Median baseline F1",
+    "score": 0.42843823722768937
+  },
+  {
+    "subject": "202_3",
+    "criterion": "Highest baseline F1",
+    "score": 0.7069078183377973
+  }
+]

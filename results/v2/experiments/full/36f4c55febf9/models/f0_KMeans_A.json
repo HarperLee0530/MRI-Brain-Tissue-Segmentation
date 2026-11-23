@@ -1,0 +1,93 @@
+{
+  "train_subjects": [
+    "110_3",
+    "112_2",
+    "12_3",
+    "13_3",
+    "15_3",
+    "16_3",
+    "17_3",
+    "191_3",
+    "1_24",
+    "202_3",
+    "205_3",
+    "2_4",
+    "4_8",
+    "5_8",
+    "7_8",
+    "8_4"
+  ],
+  "sample_counts": [
+    13754,
+    549,
+    21042,
+    12655
+  ],
+  "train_seconds": 5.584798399999272,
+  "scaler_mean": [
+    122.98916562588761
+  ],
+  "scaler_scale": [
+    41.5919340765125
+  ],
+  "scaled_variance": [
+    1.0
+  ],
+  "features": 1,
+  "spec": {
+    "normalization": "none",
+    "weights": "uniform",
+    "features": "gray",
+    "sampling": "original",
+    "other": false,
+    "mask_radius": 4.0,
+    "radius_mm": 1.5,
+    "group": "A",
+    "algorithm": "KMeans"
+  },
+  "method": "A",
+  "algorithm": "KMeans",
+  "fold": 0,
+  "selection": {
+    "k": 0,
+    "sigma": 0.0,
+    "validation_macro_f1": 0.5045517199146607
+  },
+  "tuning": {
+    "inner_train": [
+      "202_3",
+      "15_3",
+      "4_8",
+      "13_3",
+      "5_8",
+      "16_3",
+      "110_3",
+      "12_3",
+      "2_4",
+      "1_24",
+      "191_3",
+      "7_8"
+    ],
+    "validation_subjects": [
+      "17_3",
+      "112_2",
+      "8_4",
+      "205_3"
+    ],
+    "trials": [
+      {
+        "k": 0,
+        "sigma": 0.0,
+        "validation_macro_f1": 0.5045517199146607
+      }
+    ],
+    "tuning_seconds": 6.632008199998381
+  },
+  "test_subjects": [
+    "100_23",
+    "111_2",
+    "11_3",
+    "6_10"
+  ],
+  "reused_equivalent_model": "results\\v2\\experiments\\full\\36f4c55febf9\\models\\f0_KMeans_baseline.joblib"
+}

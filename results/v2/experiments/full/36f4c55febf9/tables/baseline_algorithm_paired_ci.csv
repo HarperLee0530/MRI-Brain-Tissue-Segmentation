@@ -1,0 +1,2 @@
+algorithm,method,reference,n_subjects,paired_mean_delta,ci95_low,ci95_high,interpretation
+KMeans_vs_KNN,KNN,KMeans,20,0.0662796220018631,0.005729634249748421,0.1326346128552167,"descriptive subject bootstrap; exploratory, not multiplicity-adjusted significance"

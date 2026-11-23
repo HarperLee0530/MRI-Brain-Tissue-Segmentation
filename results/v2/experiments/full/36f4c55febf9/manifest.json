@@ -1,0 +1,179 @@
+{
+  "run_id": "36f4c55febf9",
+  "mode": "full",
+  "metric_version": "full4_tissue_macro_v2",
+  "config": {
+    "seed": 4043,
+    "metric_version": "full4_tissue_macro_v2",
+    "full": {
+      "train_voxels_per_subject": 3000,
+      "validation_subjects": 4,
+      "folds": 5
+    },
+    "smoke": {
+      "train_voxels_per_subject": 600,
+      "validation_subjects": 1,
+      "folds": 2
+    },
+    "knn_neighbors": [
+      3,
+      5,
+      11
+    ],
+    "sigma_mm": [
+      0.7,
+      1.2,
+      1.8
+    ],
+    "noise_levels": [
+      0.0,
+      0.03,
+      0.05
+    ],
+    "batch_size": 20000,
+    "threads": 2,
+    "combination_rule": "positive_inner_validation_delta_only_max_two_factors"
+  },
+  "folds": [
+    {
+      "fold": 0,
+      "train": [
+        "110_3",
+        "112_2",
+        "12_3",
+        "13_3",
+        "15_3",
+        "16_3",
+        "17_3",
+        "191_3",
+        "1_24",
+        "202_3",
+        "205_3",
+        "2_4",
+        "4_8",
+        "5_8",
+        "7_8",
+        "8_4"
+      ],
+      "test": [
+        "100_23",
+        "111_2",
+        "11_3",
+        "6_10"
+      ]
+    },
+    {
+      "fold": 1,
+      "train": [
+        "100_23",
+        "110_3",
+        "111_2",
+        "11_3",
+        "12_3",
+        "13_3",
+        "16_3",
+        "17_3",
+        "202_3",
+        "205_3",
+        "2_4",
+        "4_8",
+        "5_8",
+        "6_10",
+        "7_8",
+        "8_4"
+      ],
+      "test": [
+        "112_2",
+        "15_3",
+        "191_3",
+        "1_24"
+      ]
+    },
+    {
+      "fold": 2,
+      "train": [
+        "100_23",
+        "110_3",
+        "111_2",
+        "112_2",
+        "11_3",
+        "12_3",
+        "15_3",
+        "17_3",
+        "191_3",
+        "1_24",
+        "202_3",
+        "205_3",
+        "4_8",
+        "5_8",
+        "6_10",
+        "8_4"
+      ],
+      "test": [
+        "13_3",
+        "16_3",
+        "2_4",
+        "7_8"
+      ]
+    },
+    {
+      "fold": 3,
+      "train": [
+        "100_23",
+        "110_3",
+        "111_2",
+        "112_2",
+        "11_3",
+        "13_3",
+        "15_3",
+        "16_3",
+        "191_3",
+        "1_24",
+        "202_3",
+        "205_3",
+        "2_4",
+        "5_8",
+        "6_10",
+        "7_8"
+      ],
+      "test": [
+        "12_3",
+        "17_3",
+        "4_8",
+        "8_4"
+      ]
+    },
+    {
+      "fold": 4,
+      "train": [
+        "100_23",
+        "111_2",
+        "112_2",
+        "11_3",
+        "12_3",
+        "13_3",
+        "15_3",
+        "16_3",
+        "17_3",
+        "191_3",
+        "1_24",
+        "2_4",
+        "4_8",
+        "6_10",
+        "7_8",
+        "8_4"
+      ],
+      "test": [
+        "110_3",
+        "202_3",
+        "205_3",
+        "5_8"
+      ]
+    }
+  ],
+  "source_v1": "db7ef88cac23",
+  "evaluation": "All voxels, full four-class confusion",
+  "noise": "Shared fixed clean V1 mask/reference; normalization computed from observed image",
+  "coordinates": "Relative MRI-mask bounding box, physical center and common largest half-extent; no guaranteed anatomical registration",
+  "sample_budget": "Equal nominal per-subject budget within V2; differs from original V1 12000 and is disclosed"
+}

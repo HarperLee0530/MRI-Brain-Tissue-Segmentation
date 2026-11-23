@@ -1,0 +1,21 @@
+{
+  "finalists": [
+    {
+      "method": "baseline",
+      "score": 0.4833334371530379
+    },
+    {
+      "method": "spatial",
+      "score": 0.5762381892817726
+    },
+    {
+      "method": "normalization",
+      "score": 0.5573040620941847
+    },
+    {
+      "method": "combination_spatial_normalization",
+      "score": 0.6792121796462014
+    }
+  ],
+  "selected": "combination_spatial_normalization"
+}

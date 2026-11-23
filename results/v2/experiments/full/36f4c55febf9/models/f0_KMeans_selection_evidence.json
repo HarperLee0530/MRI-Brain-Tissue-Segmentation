@@ -1,0 +1,13 @@
+{
+  "finalists": [
+    {
+      "method": "baseline",
+      "score": 0.5045517199146607
+    },
+    {
+      "method": "normalization",
+      "score": 0.5157783199565982
+    }
+  ],
+  "selected": "normalization"
+}

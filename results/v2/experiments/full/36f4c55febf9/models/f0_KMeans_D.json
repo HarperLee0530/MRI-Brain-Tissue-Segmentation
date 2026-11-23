@@ -1,0 +1,105 @@
+{
+  "train_subjects": [
+    "110_3",
+    "112_2",
+    "12_3",
+    "13_3",
+    "15_3",
+    "16_3",
+    "17_3",
+    "191_3",
+    "1_24",
+    "202_3",
+    "205_3",
+    "2_4",
+    "4_8",
+    "5_8",
+    "7_8",
+    "8_4"
+  ],
+  "sample_counts": [
+    13754,
+    549,
+    21042,
+    12655
+  ],
+  "train_seconds": 16.11058029999913,
+  "scaler_mean": [
+    122.71889884606998,
+    14.959627904841055
+  ],
+  "scaler_scale": [
+    40.52794360301833,
+    10.37356666547441
+  ],
+  "scaled_variance": [
+    0.9999977350234985,
+    0.9999920129776001
+  ],
+  "features": 2,
+  "spec": {
+    "normalization": "none",
+    "weights": "uniform",
+    "features": "std_voxel",
+    "sampling": "original",
+    "other": false,
+    "mask_radius": 4.0,
+    "radius_mm": 1.5,
+    "group": "D",
+    "algorithm": "KMeans"
+  },
+  "method": "D",
+  "algorithm": "KMeans",
+  "fold": 0,
+  "selection": {
+    "k": 0,
+    "sigma": 0.7,
+    "validation_macro_f1": 0.30155489934044166
+  },
+  "tuning": {
+    "inner_train": [
+      "202_3",
+      "15_3",
+      "4_8",
+      "13_3",
+      "5_8",
+      "16_3",
+      "110_3",
+      "12_3",
+      "2_4",
+      "1_24",
+      "191_3",
+      "7_8"
+    ],
+    "validation_subjects": [
+      "17_3",
+      "112_2",
+      "8_4",
+      "205_3"
+    ],
+    "trials": [
+      {
+        "k": 0,
+        "sigma": 0.7,
+        "validation_macro_f1": 0.30155489934044166
+      },
+      {
+        "k": 0,
+        "sigma": 1.2,
+        "validation_macro_f1": 0.29541178939922685
+      },
+      {
+        "k": 0,
+        "sigma": 1.8,
+        "validation_macro_f1": 0.28372010573400736
+      }
+    ],
+    "tuning_seconds": 50.61037550000037
+  },
+  "test_subjects": [
+    "100_23",
+    "111_2",
+    "11_3",
+    "6_10"
+  ]
+}

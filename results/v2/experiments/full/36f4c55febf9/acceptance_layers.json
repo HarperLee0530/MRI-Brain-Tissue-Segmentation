@@ -1,0 +1,10 @@
+{
+  "phase": "layers",
+  "rows": 480,
+  "subjects": 20,
+  "mode": "full",
+  "complete_volume_metrics": "passed",
+  "stored_prediction_rescoring": "passed",
+  "noise_image_consistency": "passed",
+  "nested_subject_isolation": "passed"
+}

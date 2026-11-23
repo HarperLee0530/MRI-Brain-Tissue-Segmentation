@@ -1,0 +1,213 @@
+{
+  "figures": [
+    {
+      "file": "baseline_vs_nested_selected.png",
+      "width": 2152,
+      "height": 993,
+      "dpi": [
+        299.9994,
+        299.9994
+      ]
+    },
+    {
+      "file": "layers_confusion4.png",
+      "width": 3600,
+      "height": 5400,
+      "dpi": [
+        299.9994,
+        299.9994
+      ]
+    },
+    {
+      "file": "layers_KMeans_all_methods.png",
+      "width": 3547,
+      "height": 991,
+      "dpi": [
+        299.9994,
+        299.9994
+      ]
+    },
+    {
+      "file": "layers_KNN_all_methods.png",
+      "width": 3547,
+      "height": 991,
+      "dpi": [
+        299.9994,
+        299.9994
+      ]
+    },
+    {
+      "file": "layers_macro_f1.png",
+      "width": 2100,
+      "height": 1200,
+      "dpi": [
+        299.9994,
+        299.9994
+      ]
+    },
+    {
+      "file": "layers_noise.png",
+      "width": 2700,
+      "height": 1500,
+      "dpi": [
+        299.9994,
+        299.9994
+      ]
+    },
+    {
+      "file": "layers_tissue_f1.png",
+      "width": 2100,
+      "height": 1200,
+      "dpi": [
+        299.9994,
+        299.9994
+      ]
+    },
+    {
+      "file": "qc_highest.png",
+      "width": 1455,
+      "height": 994,
+      "dpi": [
+        299.9994,
+        299.9994
+      ]
+    },
+    {
+      "file": "qc_lowest.png",
+      "width": 1455,
+      "height": 994,
+      "dpi": [
+        299.9994,
+        299.9994
+      ]
+    },
+    {
+      "file": "qc_median.png",
+      "width": 1455,
+      "height": 994,
+      "dpi": [
+        299.9994,
+        299.9994
+      ]
+    },
+    {
+      "file": "selected_confusion4.png",
+      "width": 3600,
+      "height": 1800,
+      "dpi": [
+        299.9994,
+        299.9994
+      ]
+    },
+    {
+      "file": "selected_KMeans_all_methods.png",
+      "width": 1455,
+      "height": 994,
+      "dpi": [
+        299.9994,
+        299.9994
+      ]
+    },
+    {
+      "file": "selected_KNN_all_methods.png",
+      "width": 1455,
+      "height": 994,
+      "dpi": [
+        299.9994,
+        299.9994
+      ]
+    },
+    {
+      "file": "selected_macro_f1.png",
+      "width": 2100,
+      "height": 1200,
+      "dpi": [
+        299.9994,
+        299.9994
+      ]
+    },
+    {
+      "file": "selected_noise.png",
+      "width": 2700,
+      "height": 1500,
+      "dpi": [
+        299.9994,
+        299.9994
+      ]
+    },
+    {
+      "file": "selected_tissue_f1.png",
+      "width": 2100,
+      "height": 1200,
+      "dpi": [
+        299.9994,
+        299.9994
+      ]
+    },
+    {
+      "file": "singles_confusion4.png",
+      "width": 3600,
+      "height": 5400,
+      "dpi": [
+        299.9994,
+        299.9994
+      ]
+    },
+    {
+      "file": "singles_KMeans_all_methods.png",
+      "width": 3547,
+      "height": 1810,
+      "dpi": [
+        299.9994,
+        299.9994
+      ]
+    },
+    {
+      "file": "singles_KNN_all_methods.png",
+      "width": 3547,
+      "height": 3423,
+      "dpi": [
+        299.9994,
+        299.9994
+      ]
+    },
+    {
+      "file": "singles_macro_f1.png",
+      "width": 2835,
+      "height": 1200,
+      "dpi": [
+        299.9994,
+        299.9994
+      ]
+    },
+    {
+      "file": "singles_tissue_f1.png",
+      "width": 2835,
+      "height": 1200,
+      "dpi": [
+        299.9994,
+        299.9994
+      ]
+    },
+    {
+      "file": "v2_baseline_comparison.png",
+      "width": 2152,
+      "height": 993,
+      "dpi": [
+        299.9994,
+        299.9994
+      ]
+    }
+  ],
+  "primary_subject": "100_23",
+  "array_axis": 1,
+  "slice_id": 31,
+  "segmentation_rendering": "native label arrays; transpose, origin lower, nearest; identical palette",
+  "visually_reviewed": [
+    "baseline_vs_nested_selected.png",
+    "layers_KNN_all_methods.png",
+    "selected_noise.png"
+  ],
+  "representative_qc": "display_case_selection.json",
+  "predictions_modified": false
+}

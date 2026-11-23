@@ -1,0 +1,11 @@
+{
+  "palette": [
+    "#000000",
+    "#4FC3F7",
+    "#F5B7B1",
+    "#F7DC6F"
+  ],
+  "interpolation": "nearest",
+  "metric": "full4_tissue_macro_v2",
+  "postprocessor_sha256": "b1bcb440a72c4f7aceffdfc9f83d804f6af8faee1e4d4233349eb0195a721040"
+}
