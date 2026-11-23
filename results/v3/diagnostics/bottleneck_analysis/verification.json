@@ -1,0 +1,11 @@
+{
+  "diagnostic_subjects": 20,
+  "oracle_scenarios": 80,
+  "spatial_subject_conditions": 100,
+  "pairwise_lambda_records": 200,
+  "fixed_v3_lambda2_csv_match": "passed",
+  "edge_false_positive_conservation": "passed",
+  "disagreement_partition": "passed",
+  "plots": 10,
+  "diagnostic_unit_tests": 2
+}

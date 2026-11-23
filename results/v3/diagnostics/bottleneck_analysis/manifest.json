@@ -1,0 +1,62 @@
+{
+  "source_v3": "667641b258c8",
+  "source_v2": "36f4c55febf9",
+  "source_files_sha256": {
+    "results/v3/full/667641b258c8/per_subject.csv": "6dd02cce001ec1971691f4ea805e32b1a7370950dbbc7dc1d61bd8dd9e2b5932",
+    "results/v3/full/667641b258c8/manifest.json": "ec5fb830c05d2ad8a1d30678eaf3a01df7dacccfd05f78453b06b8a2b17b6ab0",
+    "results/v3/full/667641b258c8/acceptance.json": "2b24f8257b8ffa166a70069e7d47bc0fbc9777cc0cfb64eef78986673f415d40",
+    "results/v3/full/667641b258c8/training_samples.csv": "685ac0d83603f6e38b6466eadd94038a7d018de0e1da710400f8d563e3f7452c",
+    "results/v3/full/667641b258c8/selection/fold_0.json": "94389ec6346a2e97c644bde0664398f6bacdba4fe045dbb68b1267c7216dbef3",
+    "results/v3/full/667641b258c8/selection/fold_1.json": "8f4989a618cecd9260f566cef87e974c1b9ae881586db4e9f88589c220f36f40",
+    "results/v3/full/667641b258c8/selection/fold_2.json": "4d4e860920dc2dd54ac99c827f1c1a9e2e128d63804ae5d340ef0f76dfcc07c3",
+    "results/v3/full/667641b258c8/selection/fold_3.json": "54004bba602b10c5de60ba2ecce90e9a2f03869bbbcaa00a8f6148a69f385e12",
+    "results/v3/full/667641b258c8/selection/fold_4.json": "910c5896eefdedd9dba1c6a4905773365e9171735880050950eccfcebde33b96"
+  },
+  "baseline_verification": {
+    "formal_csv_rows": 580,
+    "all_csv_metrics_recomputed": true,
+    "baseline_prediction_pairs": 20,
+    "frozen_V2_macro": 0.5783679582213497,
+    "frozen_V3_macro": 0.6128432055581625,
+    "training_budgets_and_splits_verified": true
+  },
+  "fixed_lambda_weights": [
+    0.0,
+    0.25,
+    0.5,
+    1.0,
+    2.0
+  ],
+  "extra_outer_inference": true,
+  "core_candidate_search": false,
+  "light_refits": "20 spatial KD indices plus one matched Mean+Std scaler/KNN and its appearance index",
+  "spatial_folds": [
+    {
+      "source_model_sha256": "7ed24e38c85331f3fd020246a614004727364a9f8847a2f201b658f62555882b",
+      "added_channel_fit": false,
+      "seconds": 394.7716187000042
+    },
+    {
+      "source_model_sha256": "011cb102f334911dd6badee0da2ef1ba846f80ddec0a7a4dec0d14a309468b48",
+      "added_channel_fit": false,
+      "seconds": 260.71578079999745
+    },
+    {
+      "source_model_sha256": "5589b71167f84ef5e2a63454bf744d815427a8139e0299409c55b38cde6758b9",
+      "added_channel_fit": false,
+      "seconds": 357.56436670000403
+    },
+    {
+      "source_model_sha256": "95737afc70e1869e4677fca090543bbf77ba25d6250926c28ec6fc0f324c16a4",
+      "added_channel_fit": true,
+      "seconds": 280.322857799998
+    },
+    {
+      "source_model_sha256": "f064b06fff4b3e100358def9c452c68ba417d42c2b21488b44194a39b3e1f12d",
+      "added_channel_fit": false,
+      "seconds": 221.7029454999938
+    }
+  ],
+  "outer_labels_used_for": "post-hoc diagnostics and metrics only",
+  "script_sha256": "c159a501c469ae16c9048cdfa328f0f9edfed27e4087f7f8ac3f5917c93170e7"
+}

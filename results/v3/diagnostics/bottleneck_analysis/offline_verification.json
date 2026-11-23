@@ -1,0 +1,8 @@
+{
+  "formal_csv_rows": 580,
+  "all_csv_metrics_recomputed": true,
+  "baseline_prediction_pairs": 20,
+  "frozen_V2_macro": 0.5783679582213497,
+  "frozen_V3_macro": 0.6128432055581625,
+  "training_budgets_and_splits_verified": true
+}
