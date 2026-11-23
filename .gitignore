@@ -38,3 +38,7 @@ secrets.json
 Thumbs.db
 desktop.ini
 !/results/v2/experiments/full/36f4c55febf9/final_pytest.log
+
+# V3 local-only material
+/results/v3/smoke/
+/results/v3/**/local_segmentation_not_for_publication.png
