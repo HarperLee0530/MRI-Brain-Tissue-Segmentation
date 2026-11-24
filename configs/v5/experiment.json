@@ -1,0 +1,9 @@
+{
+  "radii_mm": {"M0": 4, "M1": 1, "M2": 2, "M3": 4},
+  "omit_dilation": ["M3"],
+  "mean_loss": 0.01,
+  "individual_loss": 0.05,
+  "tie_order": ["M3", "M2", "M1"],
+  "v3_run": "667641b258c8",
+  "v4_run": "938375f4829c"
+}
