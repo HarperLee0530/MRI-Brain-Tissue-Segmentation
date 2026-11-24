@@ -52,3 +52,9 @@ desktop.ini
 /results/v4_1/smoke/
 /results/v4_1/replay/
 /results/v4_1/LATEST_SMOKE.txt
+
+# Local-only IBSR and V5 artifacts
+/data/metadata/20Normals.README.txt
+/figures/local_qualitative/
+/.v5_pytest/
+pytest-cache-files-*/

@@ -1,0 +1,34 @@
+{
+  "subjects": 20,
+  "folds": 5,
+  "rows": 80,
+  "clean_only": true,
+  "metric_version": "full4_tissue_macro_v2",
+  "timings": [
+    {
+      "seconds": 0,
+      "tissue_inferences": 0,
+      "gate_inferences": 0
+    },
+    {
+      "seconds": 0,
+      "tissue_inferences": 0,
+      "gate_inferences": 0
+    },
+    {
+      "seconds": 0,
+      "tissue_inferences": 0,
+      "gate_inferences": 0
+    },
+    {
+      "seconds": 0,
+      "tissue_inferences": 0,
+      "gate_inferences": 0
+    },
+    {
+      "seconds": 0,
+      "tissue_inferences": 0,
+      "gate_inferences": 0
+    }
+  ]
+}

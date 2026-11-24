@@ -109,3 +109,13 @@ reports/         experiment analysis and reporting utilities
 The dataset has 20 subjects and uses handcrafted features. CSF remains difficult, and Other-class false positives persist. Consistent orientation does not guarantee anatomical correspondence between subjects. Synthetic noise on an MRI with a fixed clean-image mask differs from clinical acquisition variability. These results do not establish clinical performance.
 
 The 20 normal MR brain data sets and their manual segmentations were provided by the Center for Morphometric Analysis at Massachusetts General Hospital and are available at http://www.cma.mgh.harvard.edu/ibsr/. See the [official IBSR 20Normals download listing](https://www.nitrc.org/frs/?group_id=48) and the accompanying README for research-use terms, participation and publication permissions.
+# V5 candidate mask refinement
+
+V5 tests whether a more selective MRI-only mask can reduce Other contamination
+without sacrificing tissue coverage. All five inner validations retained M0.
+The clean full-volume Macro-F1 was 0.6128 for the tissue KNN and 0.6605 with the
+frozen V4 gate. Both equal the matched historical baselines.
+
+See [V5 results and reproduction](reports/V5_RESULTS.md) and the
+[mask audit](reports/V5_MASK_AUDIT.md).
+
