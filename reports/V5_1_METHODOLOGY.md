@@ -14,8 +14,9 @@ Run from the repository using the project Python environment. The parent directo
 python -m pytest -q
 python -m src.v5_1.run audit --data-root ..
 python -m src.v5_1.run benchmark --data-root ..
-# After approval if any fold chose a new mask:
+# Full evaluation was run after approval:
 python -m src.v5_1.run full --data-root ..
+python -m reports.v5_1_downstream results/v5_1/d3a8fd14d3d9
 python -m reports.v5_1_figures results/v5_1/d3a8fd14d3d9
 # Optional local-only MRI comparison:
 python -m reports.v5_1_figures results/v5_1/d3a8fd14d3d9 --local-data-root ..

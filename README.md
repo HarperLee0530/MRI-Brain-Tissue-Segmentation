@@ -122,8 +122,9 @@ See [V5 results and reproduction](reports/V5_RESULTS.md) and the
 # V5.1 decoupled mask refinement
 
 The 20-subject mask study selected 2 mm closing with slice filling (M5) in
-four folds and 2 mm closing without slice filling (M8) in one fold. Only
-the fixed runtime benchmark has run downstream. Full downstream evaluation
-is pending approval. See [V5.1 results](reports/V5_1_RESULTS.md) and
+four folds and 2 mm closing without slice filling (M8) in one fold.
+The complete five-fold evaluation raised mean gated Macro-F1 from 0.6605 to
+0.6638 while mean CSF recall fell by 2.01 percentage points.
+See [V5.1 results](reports/V5_1_RESULTS.md) and
 [reproduction commands](reports/V5_1_METHODOLOGY.md).
 

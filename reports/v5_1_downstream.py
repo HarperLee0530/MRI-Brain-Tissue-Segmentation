@@ -25,9 +25,14 @@ def diagnosis(run, tests_passed=None):
     quality = pd.read_csv(run / "mask_quality_per_subject.csv").set_index(["subject", "mask"])
     if len(data) != 80 or data.duplicated(["subject", "group"]).any():
         raise ValueError("Expected 20 subjects with four predictions each")
-    records, fold2 = [], []
+    records, fold2, paired_masks = [], [], []
     for (fold, sid), group_data in data.groupby(["fold", "subject"]):
         grouped = group_data.set_index("group")
+        selected = grouped.loc["B", "mask"]
+        if grouped.loc["D", "mask"] != selected:
+            raise ValueError(f"Groups B and D must share a candidate mask for {sid}")
+        delta = quality.loc[(sid, selected)] - quality.loc[(sid, "M0")]
+        paired_masks.append(dict(fold=fold, subject=sid, selected=selected, **delta.to_dict()))
         matrices = {g: np.asarray(json.loads(row.confusion_matrix_4))
                     for g, row in grouped.iterrows()}
         gate_rejection = {}
@@ -60,6 +65,7 @@ def diagnosis(run, tests_passed=None):
     errors = pd.DataFrame(records)
     errors.to_csv(run / "error_decomposition_per_subject.csv", index=False)
     pd.DataFrame(fold2).to_csv(run / "fold2_csf_per_subject.csv", index=False)
+    pd.DataFrame(paired_masks).to_csv(run / "selected_mask_deltas.csv", index=False)
     keys = ["macro_f1", "background_false_positive_rate", "tissue_recall",
             *(f"{t}_{m}" for t in ("CSF", "GM", "WM") for m in ("precision", "recall", "f1"))]
     data.groupby(["fold", "group"])[keys].mean().to_csv(run / "fold_metrics.csv")

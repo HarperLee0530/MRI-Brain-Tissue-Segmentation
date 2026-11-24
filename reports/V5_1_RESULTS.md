@@ -1,7 +1,7 @@
 # V5.1 results and benchmark
 
 Run `d3a8fd14d3d9` completed the 20-subject mask study in 157.4 seconds. M0
-matched the historical voxel masks and V5 subject-level metrics. All 57
+matched the historical voxel masks and V5 subject-level metrics. All 59
 tests passed, including the 52 existing tests.
 
 | Mask | Precision | Tissue coverage | CSF coverage | GM coverage | WM coverage | Dice |
@@ -48,12 +48,41 @@ took 106.9 seconds. A Windows process sample during the run recorded a
 
 This runtime benchmark covers four outer subjects and does not determine the
 overall V5.1 outcome. The new mask improved the benchmark's Other FP rate
-with modest decreases in Macro-F1 and tissue detection recall. All five
-folds select a new mask, so formal completion needs fresh tissue and gate
-inference for the four remaining folds. The measured rate gives a rough
-total of 8.9 minutes, or 7.1 minutes remaining, assuming similar volumes
-and runtimes. Full inference is **pending approval**. No five-fold downstream
-improvement is claimed.
+with modest decreases in Macro-F1 and tissue detection recall. The same
+checkpoint was reused after approval.
+
+## Complete five-fold evaluation
+
+All results below are equally weighted across subjects. B and D use the
+same inner-selected mask and shared tissue predictions. C and D use the
+same frozen fold-specific V4 gate policy.
+
+| Group | Macro-F1 | Other FP rate | Tissue detection recall | CSF precision | CSF recall | CSF F1 | GM F1 | WM F1 |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| A: M0 + tissue KNN | 0.6128 | 5.87% | 98.03% | 48.68% | 59.98% | 0.5042 | 0.6371 | 0.6972 |
+| B: Selected mask + tissue KNN | 0.6301 | 5.34% | 97.72% | 56.39% | 58.47% | 0.5400 | 0.6498 | 0.7005 |
+| C: M0 + V4 gate | 0.6605 | 2.51% | 95.80% | 59.29% | 57.04% | 0.5470 | 0.7166 | 0.7180 |
+| D: Selected mask + V4 gate | 0.6638 | 2.36% | 95.77% | 59.78% | 55.03% | 0.5450 | 0.7253 | 0.7213 |
+
+| Fold | Mask | A | B | C | D | D−C | Seconds |
+|---:|---|---:|---:|---:|---:|---:|---:|---:|
+| 0 | M5 | 0.6030 | 0.6013 | 0.6606 | 0.6550 | −0.0056 | 106.9 |
+| 1 | M5 | 0.6634 | 0.6845 | 0.6634 | 0.6845 | +0.0212 | 37.3 |
+| 2 | M8 | 0.5123 | 0.5766 | 0.6391 | 0.6506 | +0.0115 | 89.7 |
+| 3 | M5 | 0.5984 | 0.6038 | 0.6350 | 0.6292 | −0.0058 | 80.8 |
+| 4 | M5 | 0.6872 | 0.6844 | 0.7046 | 0.6999 | −0.0047 | 75.0 |
+
+Full downstream processing took 389.6 seconds including the benchmark;
+the remaining four folds took 282.7 seconds. The frozen fold 1 gate was
+disabled by the historical policy. Across the study, 20 tissue inferences
+and 16 gate inferences ran. B improved over A by 0.0173 Macro-F1
+(14 improved, 6 declined); D improved over C by 0.0033 (11 improved,
+9 declined). The paired CSV includes all subject-level metrics and
+error counts. The gain with the gate was smaller, with a 2.01-point CSF
+recall loss and a small CSF F1 loss. The exploratory design and mixed
+subject outcomes limit the case for replacing V4 as the default.
+
+[Downstream error decomposition](V5_1_DOWNSTREAM_DIAGNOSIS.md)
 
 [Run tables and selections](../results/v5_1/d3a8fd14d3d9/) ·
 [Aggregate figures](../figures/v5_1/) · [Reproduce](V5_1_METHODOLOGY.md)
