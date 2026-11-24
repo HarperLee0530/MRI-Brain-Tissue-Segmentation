@@ -56,5 +56,6 @@ desktop.ini
 # Local-only IBSR and V5 artifacts
 /data/metadata/20Normals.README.txt
 /figures/local_qualitative/
+/figures/v5_1/local/
 /.v5_pytest/
 pytest-cache-files-*/
