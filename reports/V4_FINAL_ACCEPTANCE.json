@@ -1,0 +1,29 @@
+{
+  "formal_run": "938375f4829c",
+  "historical_v4_commit": "566b7925625a19a7b20990c3aa2fdaabe16dadb2",
+  "audited_github_base": "c6e4726b7cf8bcf9bf6d4035adeac7a42914b9f9",
+  "python": "3.14.6",
+  "tests_passed": 59,
+  "checks": {
+    "required_source": "PASS",
+    "configuration": "PASS",
+    "historical_settings": "PASS",
+    "dependency_resolution": "PASS",
+    "remote_github_files": "PASS",
+    "clean_checkout_environment": "PASS",
+    "automated_tests": "PASS",
+    "smoke_test": "PASS",
+    "historical_result_records": "PASS",
+    "historical_prediction_consistency": "NOT VERIFIED",
+    "fresh_inference_reproducibility": "NOT VERIFIED",
+    "full_five_fold_rerun": "NOT VERIFIED",
+    "dataset_usage_restrictions": "PASS",
+    "reproduction_documentation": "PASS"
+  },
+  "notes": {
+    "remote_github_files": "134 scoped tracked files verified against the pinned GitHub base; release changes are verified after publication.",
+    "historical_result_records": "160 archived confusion matrices and 20 reference label totals verified.",
+    "historical_prediction_consistency": "Original V3 and V4 voxel arrays not found in inspected artifact roots.",
+    "smoke_test": "Four training subjects, one held-out subject, clean MRI, both tissue and gate predictions rescored."
+  }
+}

@@ -59,3 +59,5 @@ desktop.ini
 /figures/v5_1/local/
 /.v5_pytest/
 pytest-cache-files-*/
+/release_local/
+/START_HERE.md
