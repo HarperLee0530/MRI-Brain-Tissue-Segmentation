@@ -1,0 +1,17 @@
+{
+  "baseline_run": "abe5cdc0a3b7",
+  "seed": 4043,
+  "mean_loss": 0.01,
+  "individual_loss": 0.05,
+  "tie_order": ["M5", "M6", "M7", "M8", "M9"],
+  "v3_run": "667641b258c8",
+  "v4_run": "938375f4829c",
+  "candidates": {
+    "M0": {"erosion_radius_mm": 4, "dilation_radius_mm": 4, "closing_radius_mm": 4, "enable_slice_fill": true, "enable_volume_fill": true},
+    "M5": {"erosion_radius_mm": 4, "dilation_radius_mm": 4, "closing_radius_mm": 2, "enable_slice_fill": true, "enable_volume_fill": true},
+    "M6": {"erosion_radius_mm": 4, "dilation_radius_mm": 4, "closing_radius_mm": 0, "enable_slice_fill": true, "enable_volume_fill": true},
+    "M7": {"erosion_radius_mm": 4, "dilation_radius_mm": 4, "closing_radius_mm": 4, "enable_slice_fill": false, "enable_volume_fill": true},
+    "M8": {"erosion_radius_mm": 4, "dilation_radius_mm": 4, "closing_radius_mm": 2, "enable_slice_fill": false, "enable_volume_fill": true},
+    "M9": {"erosion_radius_mm": 4, "dilation_radius_mm": 4, "closing_radius_mm": 0, "enable_slice_fill": false, "enable_volume_fill": true}
+  }
+}
