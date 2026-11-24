@@ -1,0 +1,16 @@
+{
+  "title": "Error-driven MRI segmentation research",
+  "source_commit": "b8ce70f98d4251c44696a484c00e2524cc88c7e8",
+  "method": "Research stages and supplementary branches",
+  "run_ids": [
+    "938375f4829c",
+    "f605e4f4f142",
+    "36f4c55febf9"
+  ],
+  "sources": [
+    {
+      "path": "results/v4/full/938375f4829c/manifest.json",
+      "sha256": "745aefc8868937d037e2c6a83c97e9f15b7ff158f037df652a284bf2af956c53"
+    }
+  ]
+}

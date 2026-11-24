@@ -1,0 +1,3 @@
+# Existing project environment supplies NumPy, SciPy, Matplotlib and pandas.
+scikit-image==0.26.0
+lazy-loader==0.6
