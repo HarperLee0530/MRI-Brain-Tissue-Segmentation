@@ -1,7 +1,12 @@
 # Figure index
 
+Both themes use a white background. To find the brain figures, start with
+`figures/local_qualitative/visualization_v1/00_brain_overview_presentation.png`.
+The clean side-by-side comparison is
+`split_view/presentation/05_comparison.png` under that same base.
+
 Local base `figures/local_qualitative/visualization_v1/`. Aggregate base
-`figures/visualization_v1/aggregate/`. Each listed stem is under
+`visualization/figures/`. Each listed stem is under
 `paper/` and `presentation/` within its figure family. PNG is 300 DPI.
 Paper also has PDF; aggregate has PDF in both themes. JSON beside the
 figures records data sources and verification. See the [commands](VISUALIZATION_GUIDE.md).
@@ -16,7 +21,7 @@ figures records data sources and verification. See the [commands](VISUALIZATION_
 | 06 | `multi_planar/06_multiplanar` | Orthogonal small multiples show a common native coordinate | Verified spacing and matched arrays, qualitative |
 | 07 | `anatomical_detail/07_contours` | Reference-centered focus and context at the CSF interface | Native labels, qualitative |
 | 08 | `reconstruction_3d/08_surface`, `08_tissues` | Matched 3D cameras compare combined and isolated tissue surfaces | Reference and verified refits, reconstruction |
-| 09 | `error_maps/09_gate_map`, `09_volume` | Error overlays and per-slice profiles reveal rejection costs and remaining errors | Matched V3/V4/V4.1 and checked formal totals, qualitative |
+| 09 | `error_maps/09_gate_map`, `09_gate_map_colors`, `09_volume` | MRI overlay, color-only error classes, and per-slice profiles | Matched V3/V4/V4.1 and checked formal totals, qualitative |
 | 10 | `multi_subject/10_subjects` | Retrospective facets show median, gain, decline and recall cases | V4 paired records and matched arrays, qualitative |
 | 11 | `11_sankey` | Pooled count ribbons explain major confusion flows | V3/V4 full-volume archive, aggregate |
 | 12 | `12_heatmap`, `12_delta` | Shared limits and zero-centered color show individual differences | V3/V4/V4.1 records, aggregate |

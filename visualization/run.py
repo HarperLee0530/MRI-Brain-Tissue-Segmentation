@@ -2,6 +2,11 @@
 import argparse
 from pathlib import Path
 import subprocess
+import sys
+
+# VS Code's Run Python File starts with visualization/ on the import path.
+if __package__ in (None, ""):
+    sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
 import matplotlib
 matplotlib.use("Agg")
@@ -14,8 +19,12 @@ from v3.run import ROOT, configure_data, write
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--mode", choices=("audit","aggregate","qualitative","reconstruction","full"), required=True)
-    parser.add_argument("--data-root", type=Path, default=ROOT)
+    parser.add_argument("--mode", choices=("audit","aggregate","qualitative","reconstruction","full"),
+                        default="qualitative")
+    parent_data = ROOT.parent / "data"
+    use_parent = ((parent_data / "metadata/alignment_verified.json").is_file()
+                  and (parent_data / "raw/20Normals_T1_analyze").is_dir())
+    parser.add_argument("--data-root", type=Path, default=ROOT.parent if use_parent else ROOT)
     parser.add_argument("--artifact-root", type=Path)
     parser.add_argument("--subject")
     parser.add_argument("--models", nargs="+", choices=NAMES, default=NAMES)
@@ -24,7 +33,7 @@ def main():
     args = parser.parse_args()
     themes = ["paper","presentation"] if args.theme == "both" else [args.theme]
     local = ROOT / "figures/local_qualitative/visualization_v1"
-    public = ROOT / "figures/visualization_v1/aggregate"
+    public = ROOT / "visualization/figures"
     if args.output:
         if args.mode == "aggregate":
             public = args.output.resolve()
@@ -54,7 +63,8 @@ def main():
             provider.prepare(cases)
         for case,dose in cases:
             provider.fetch(case,dose,args.models)
-        write(local/"manifests"/"predictions.json",dict(default_subject=sid, subjects=subjects,
+        manifest = "predictions_reconstruction.json" if args.mode == "reconstruction" else "predictions.json"
+        write(local/"manifests"/manifest,dict(default_subject=sid, subjects=subjects,
               planned_case_noise_pairs=cases, records=[dict(subject=s,noise=d,**e)
                   for (s,d,n),e in provider.evidence.items()]))
         if args.mode in ("qualitative","full"):

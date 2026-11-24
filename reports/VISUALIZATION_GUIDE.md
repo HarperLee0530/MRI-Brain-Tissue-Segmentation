@@ -1,5 +1,20 @@
 # Reproduce the static visualization suite
 
+On the original Windows layout, open `v4_release_work` as the VS Code
+folder. Run **Tasks: Run Task → MRI: Run visualization** and choose a mode,
+or run `./run_visualization.ps1 -Mode qualitative` in PowerShell. The task
+uses the parent project's `.venv`, even if plain `python` resolves to a
+different interpreter. It automatically loads the isolated packages for
+`reconstruction` and `full`.
+
+**Run Python File** on `visualization/run.py` also works and defaults to
+the qualitative figures. In the original Windows layout it detects the
+validated data and archived predictions in the parent project.
+
+If VS Code previously selected another interpreter, use
+**Python: Select Interpreter → Enter interpreter path** and choose the
+parent project's `.venv/Scripts/python.exe`.
+
 Use the visualization checkout root. Python 3.14.6 and the existing project
 environment suffice for aggregate and 2D figures. Set the data and artifact
 roots to the validated original project. Run the following in PowerShell

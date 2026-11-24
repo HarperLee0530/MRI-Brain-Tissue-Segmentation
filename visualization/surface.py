@@ -31,7 +31,7 @@ def render(provider, root, subject, theme):
         for r,(el,az) in enumerate(views):
             for i,name in enumerate(names):
                 ax=axes[r,i]
-                ax.set_facecolor("black")
+                ax.set_facecolor("white")
                 ax.view_init(el,az,vertical_axis="y")
                 ax.set(xlim=ext[0],ylim=ext[1],zlim=ext[2])
                 ax.set_box_aspect(np.diff(ext).ravel())
@@ -43,7 +43,7 @@ def render(provider, root, subject, theme):
                     if item is None: continue
                     vertices,faces=item
                     ax.add_collection3d(Poly3DCollection(vertices[faces],facecolors=COLORS[j+1],
-                                                       linewidths=0,alpha=.23 if j==1 and not separate else 1,
+                                                       linewidths=0,alpha=.40 if j==1 and not separate else 1,
                                                        shade=True,rasterized=True))
                 ax.set_title(f"{name} · native {r+1}",fontsize=9)
         save(fig,root,"reconstruction_3d","08_tissues" if separate else "08_surface",

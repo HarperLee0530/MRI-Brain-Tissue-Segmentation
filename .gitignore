@@ -60,4 +60,5 @@ desktop.ini
 /.v5_pytest/
 pytest-cache-files-*/
 /release_local/
+/visualization/WHITE_FIGURES/
 /START_HERE.md

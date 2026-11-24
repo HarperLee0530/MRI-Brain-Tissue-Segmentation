@@ -21,8 +21,7 @@ SHORT = ["Macro-F1","CSF recall","GM recall","WM recall","Other FP"]
 
 def render(root, theme):
     palette(theme)
-    light=theme=="paper"
-    plt.rcParams.update({"axes.facecolor":"white" if light else "#15181D",
+    plt.rcParams.update({"axes.facecolor":"white",
                          "axes.spines.top":False,"axes.spines.right":False,
                          "grid.alpha":.2,"axes.edgecolor":"#8094AF"})
     path4=FORMAL/"per_subject.csv"; path41=V41/"per_subject.csv"
@@ -50,7 +49,7 @@ def render(root, theme):
     for i,label in enumerate(labels):
         x=.07+i*.143
         ax.text(x,.64,label,ha="center",va="center",fontsize=10,transform=ax.transAxes,
-                bbox=dict(boxstyle="round,pad=.55",facecolor="#294f50" if not light else "#e8f3f1",
+                bbox=dict(boxstyle="round,pad=.55",facecolor="#e8f3f1",
                           edgecolor=SERIES[1] if i in (4,5) else SERIES[0]))
         if i: ax.annotate("",xy=(x-.057,.64),xytext=(x-.092,.64),xycoords="axes fraction",
                           arrowprops=dict(arrowstyle="->",color=SERIES[0]))

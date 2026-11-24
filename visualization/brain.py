@@ -7,15 +7,22 @@ from matplotlib.colors import ListedColormap
 from matplotlib.patches import Patch, Rectangle
 import numpy as np
 import pandas as pd
+from PIL import Image
+from scipy.ndimage import binary_closing, binary_fill_holes
 
 from src.data import load_data
 from visualization.prediction_provider import NAMES, digest
 from v3.run import write
 
-COLORS = ["#000000", "#4FC3F7", "#F5B7B1", "#F7DC6F"]
+COLORS = ["#FFFFFF", "#007FA8", "#CB6775", "#D4A52E"]
 TISSUE = ListedColormap(COLORS)
-ERROR_COLORS = ["#000000", "#55B8A5", "#DD7777", "#bb597b", "#E6C36A", "#8094AF"]
+MASK = ListedColormap(["#FFFFFF", "#45657A"])
+ERROR_COLORS = ["#FFFFFF", "#13836B", "#C94446", "#952862", "#B77B07", "#476694"]
 ERROR = ListedColormap(ERROR_COLORS)
+GATE_COLORS = ["#FFFFFF", "#009E73", "#E32C44", "#A2249D", "#EE9300", "#2065E0"]
+GATE_MAP = ListedColormap(GATE_COLORS)
+GATE_LABELS = ("Corrected background", "Rejected correct tissue", "Rejected misclassified tissue",
+               "Remaining background FP", "Wrong tissue class")
 
 
 def error_map(gt, before, after):
@@ -47,6 +54,9 @@ class Case:
         _, _, _, clean_mask, _ = provider.fetch(subject, 0., ())
         clean = self.image if not noise else load_data.load_subject(subject)[0]
         self.window = np.percentile(clean[clean_mask], [1, 99.5])
+        # Hide only exterior under-window pixels. Keep enclosed dark
+        # structures and all predicted/reference tissue visible.
+        self.image_support = (clean > self.window[0]) | clean_mask | (self.truth > 0)
         region = np.nonzero(self.mask | (self.truth > 0))
         self.bounds = [(max(0, int(a.min())-5), min(n, int(a.max())+6))
                        for a, n in zip(region, self.truth.shape)]
@@ -60,24 +70,32 @@ class Case:
         slices = tuple(slice(*self.bounds[a]) for a in remaining)
         return np.take(data, index, axis=axis)[slices].T
 
-    def panel(self, ax, array, axis, index, title=None, kind="label", overlay=None, contour=None):
+    def panel(self, ax, array, axis, index, title=None, kind="label", overlay=None, contour=None,
+              overlay_alpha=.65, base_alpha=1.0):
         self.used.add((axis, index))
-        ax.set_facecolor("black")
+        ax.set_facecolor("white")
         ax.set_xticks([])
         ax.set_yticks([])
+        for spine in ax.spines.values():
+            spine.set_visible(False)
         remaining = [a for a in range(3) if a != axis]
         aspect = self.spacing[remaining[1]] / self.spacing[remaining[0]]
         if array is None:
-            ax.text(.5, .5, "Evidence unavailable", color="white", ha="center", transform=ax.transAxes)
+            ax.text(.5, .5, "Evidence unavailable", color="#536779", ha="center", transform=ax.transAxes)
         else:
-            cmap = {"label":TISSUE, "gray":"gray", "mask":"gray", "error":ERROR}[kind]
-            lo, hi = self.window if kind == "gray" else (0, {"label":3,"mask":1,"error":5}[kind])
-            ax.imshow(self.raster(array, axis, index), cmap=cmap, vmin=lo, vmax=hi,
-                      interpolation="nearest", aspect=aspect, origin="lower")
+            cmap = {"label":TISSUE, "gray":"gray", "mask":MASK, "error":ERROR, "gate":GATE_MAP}[kind]
+            lo, hi = self.window if kind == "gray" else (0, {"label":3,"mask":1,"error":5,"gate":5}[kind])
+            pixels = self.raster(array, axis, index)
+            if kind == "gray":
+                support = self.raster(self.image_support, axis, index)
+                closed = binary_closing(np.pad(support, 4), iterations=4)[4:-4, 4:-4]
+                pixels = np.ma.masked_where(~binary_fill_holes(support | closed), pixels)
+            ax.imshow(pixels, cmap=cmap, vmin=lo, vmax=hi,
+                      interpolation="nearest", aspect=aspect, origin="lower", alpha=base_alpha)
             if overlay is not None:
                 cmap, max_label, labels = overlay
                 ax.imshow(np.ma.masked_equal(labels, 0), cmap=cmap, vmin=0, vmax=max_label,
-                          interpolation="nearest", aspect=aspect, origin="lower", alpha=.65)
+                          interpolation="nearest", aspect=aspect, origin="lower", alpha=overlay_alpha)
             if contour is not None:
                 raster = self.raster(contour, axis, index)
                 for n in (1, 2, 3):
@@ -85,7 +103,7 @@ class Case:
                     if part.any() and not part.all():
                         ax.contour(part, levels=[.5], colors=[COLORS[n]], linewidths=.55)
         if title:
-            ax.set_title(title, fontsize=9, pad=3)
+            ax.set_title(title, fontsize=10, pad=6)
 
     def metadata(self):
         paths = {}
@@ -95,18 +113,19 @@ class Case:
         return dict(subject=self.subject, noise=self.noise, spacing_mm=self.spacing.tolist(),
                     crop_native=self.bounds, percentile_window=self.window.tolist(),
                     slices=sorted(self.used), sources=paths, predictions=self.evidence,
+                    exterior_display="white outside slice-filled clean MRI support, mask and reference",
                     orientation="native axes; no anatomical direction labels")
 
 
 def save(fig, root, folder, name, title, theme, cases, note="", legend=True):
     dest = root / folder / theme
     dest.mkdir(parents=True, exist_ok=True)
-    fig.suptitle(title, fontsize=14, fontweight="bold")
+    fig.suptitle(title, fontsize=18 if theme == "presentation" else 15, fontweight="bold")
     if legend:
         fig.legend(handles=[Patch(color=c,label=t) for c,t in zip(COLORS[1:],("CSF","GM","WM"))],
-                   loc="outside lower center", ncol=3, frameon=False)
+                   loc="outside lower center", ncol=3, frameon=False, fontsize=10)
     if note:
-        fig.text(.015, .009, note, fontsize=6)
+        fig.supxlabel(note, fontsize=8, color="#536779")
     fig.savefig(dest/f"{name}.png", dpi=300)
     if theme == "paper":
         fig.savefig(dest/f"{name}.pdf", dpi=300)
@@ -122,11 +141,62 @@ def grid(rows, cols, size):
 
 
 def palette(theme):
-    dark = theme == "presentation"
-    ink = "#eef2f8" if dark else "#202a34"
-    plt.rcParams.update({"figure.facecolor":"#15181D" if dark else "white", "text.color":ink,
+    ink = "#182D40"
+    plt.rcParams.update({"figure.facecolor":"white", "axes.facecolor":"white", "text.color":ink,
                          "axes.labelcolor":ink, "xtick.color":ink, "ytick.color":ink,
                          "axes.titlecolor":ink, "font.family":"DejaVu Sans"})
+
+
+def save_overview(root, theme):
+    panels = [
+        ("MRI, reference labels and V4 G3", "split_view", "05_comparison"),
+        ("Tissue classes", "tissue_decomposition", "03_g3"),
+        ("MRI overlay", "split_view", "05_hero"),
+        ("Three views", "multi_planar", "06_multiplanar"),
+    ]
+    fig, axes = grid(2, 2, (13, 8))
+    for ax, (title, folder, name) in zip(axes.flat, panels):
+        path = root / folder / theme / f"{name}.png"
+        with Image.open(path) as panel:
+            panel.thumbnail((1400, 900))
+            ax.imshow(np.asarray(panel))
+        ax.set_axis_off()
+        ax.set_title(title, loc="left", fontsize=11, fontweight="bold")
+    fig.suptitle("Brain segmentation / Figure finder", fontsize=20, fontweight="bold")
+    fig.savefig(root / f"00_brain_overview_{theme}.png", dpi=240)
+    plt.close(fig)
+
+
+def render_gate_maps(case, root, theme, axis=1):
+    """Show the same exact voxel categories with and without the MRI backdrop."""
+    if not {"V3", "V4 G3"} <= case.pred.keys():
+        return
+    palette(theme)
+    models = [name for name in ("V4 G3", "V4.1") if name in case.pred]
+    errors = {name: error_map(case.truth, case.pred["V3"], case.pred[name]) for name in models}
+    other_axes = tuple(a for a in range(3) if a != axis)
+    valid = np.flatnonzero(case.mask.any(axis=other_axes))
+    slices = [int(valid[round(frac * (len(valid)-1))]) for frac in (.25, .5, .75)]
+    for overlay in (True, False):
+        fig, axes = grid(len(models), len(slices), (12.6, 7.6))
+        for i, name in enumerate(models):
+            for j, sl in enumerate(slices):
+                ax = axes[i, j]
+                raster = case.raster(errors[name], axis, sl)
+                title = f"Slice {sl}" if i == 0 else None
+                if overlay:
+                    case.panel(ax, case.image, axis, sl, title, "gray",
+                               overlay=(GATE_MAP, 5, raster), overlay_alpha=.92, base_alpha=.66)
+                else:
+                    case.panel(ax, errors[name], axis, sl, title, "gate")
+                ax.set_xlabel(f"{np.count_nonzero(raster):,} marked voxels", fontsize=9)
+                if j == 0:
+                    ax.set_ylabel(name, fontsize=11, fontweight="bold", labelpad=10)
+        fig.legend(handles=[Patch(facecolor=c, label=s) for c, s in zip(GATE_COLORS[1:], GATE_LABELS)],
+                   loc="outside lower center", ncol=3, frameon=False, fontsize=9)
+        save(fig, root, "error_maps", "09_gate_map" if overlay else "09_gate_map_colors",
+             "Spatial impact of binary tissue rejection" if overlay else "Binary tissue gate / Error classes",
+             theme, [case], legend=False)
 
 
 def render(provider, root, sid, subjects, theme, models=NAMES):
@@ -180,6 +250,12 @@ def render(provider, root, sid, subjects, theme, models=NAMES):
         c.panel(ax[0,0],mri,axis,ix,kind="gray",overlay=(TISSUE,3,pairs[0][1]))
         ax[0,0].axvline(g.shape[1]//2-.5,color="#eef2f8",lw=.55)
         save(fig,root,"split_view","05_hero","MRI | V4 G3",theme,[c])
+        fig,axes=grid(1,3,(11,4.6))
+        for panel,(n,d,k) in zip(axes.flat,[("Source MRI",mri,"gray"),
+                                          ("Reference labels",gt,"label"),("V4 G3 segmentation",g3,"label")]):
+            c.panel(panel,d,axis,ix,n,k)
+        save(fig,root,"split_view","05_comparison","V4 G3 brain tissue segmentation",theme,[c],
+             f"Subject {sid} / native axis {axis}, slice {ix} / matched crop and scale")
     fig,axes=grid(3,4,(12,9))
     for a,row in enumerate(axes):
         for ax,(n,d,k) in zip(row,[*pred[:2],("V3",p.get("V3"),"label"),("V4 G3",g3,"label")]):
@@ -201,16 +277,7 @@ def render(provider, root, sid, subjects, theme, models=NAMES):
     save(fig,root,"anatomical_detail","07_contours","Tissue contours around the CSF ROI",theme,[c],
          f"ROI: median reference CSF coordinate; displayed bounds {bounds}.")
     if g3 is not None and "V3" in p:
-        fig,axes=grid(2,3,(12,7))
-        for j,sl in enumerate([int(valid[round(r*(len(valid)-1))]) for r in (.25,.5,.75)]):
-            for row,name in zip(axes,("V4 G3","V4.1")):
-                if name in p:
-                    err=error_map(gt,p["V3"],p[name])
-                    r=c.raster(err,axis,sl)
-                    c.panel(row[j],mri,axis,sl,f"{name} · slice {sl} · {np.count_nonzero(r):,} marked","gray",
-                            overlay=(ERROR,5,r))
-        explain="Teal: corrected Other | Red: rejected correct tissue | Mauve: rejected wrong tissue | Gold: remaining Other FP | Blue: wrong tissue."
-        save(fig,root,"error_maps","09_gate_map","Spatial impact of binary tissue rejection",theme,[c],explain,False)
+        render_gate_maps(c, root, theme, axis)
         verification={}
         volfig,volaxes=grid(1,2,(12,4))
         for ax,name in zip(volaxes.flat,("V4 G3","V4.1")):
@@ -251,3 +318,5 @@ def render(provider, root, sid, subjects, theme, models=NAMES):
             a.panel(ax,d,axis,ix,n if r==0 else None,k)
         axes[r,0].set_ylabel(f"{level:.0%} noise")
     save(fig,root,"noise","16_visual_noise","Deterministic Gaussian noise comparison",theme,cases)
+    if g3 is not None:
+        save_overview(root, theme)
