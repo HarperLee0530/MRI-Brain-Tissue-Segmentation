@@ -1,0 +1,589 @@
+{
+  "selected": "M5",
+  "validation": [
+    "2_4",
+    "1_24",
+    "13_3",
+    "7_8"
+  ],
+  "candidates": {
+    "M0": {
+      "eligible": true,
+      "reasons": [],
+      "worst_tissue_loss": 0.0,
+      "mean_loss": {
+        "coverage": 0.0,
+        "csf_coverage": 0.0,
+        "gm_coverage": 0.0,
+        "wm_coverage": 0.0
+      },
+      "mean": {
+        "coverage": 0.9791563856837646,
+        "precision": 0.5751825548494784,
+        "contamination": 0.42481744515052156,
+        "dice": 0.7224071085560663,
+        "csf_coverage": 1.0,
+        "gm_coverage": 0.967279905985387,
+        "wm_coverage": 0.9981183278846847,
+        "voxels": 627752.25,
+        "volume_mm3": 2315670.4748101165,
+        "fp": 273061.5,
+        "fn": 6632.75,
+        "interior_fp_gt5mm": 143743.0,
+        "boundary_fp_le5mm": 129318.5
+      },
+      "subjects": {
+        "2_4": {
+          "coverage": 0.9545719165414961,
+          "precision": 0.6517576164845035,
+          "contamination": 0.3482423835154965,
+          "dice": 0.7746225220875148,
+          "csf_coverage": 1.0,
+          "gm_coverage": 0.9265143256316085,
+          "wm_coverage": 0.9979982337356491,
+          "voxels": 455361,
+          "volume_mm3": 1953783.8683656917,
+          "fp": 158576,
+          "fn": 14124,
+          "interior_fp_gt5mm": 74112,
+          "boundary_fp_le5mm": 84464
+        },
+        "1_24": {
+          "coverage": 0.9854898711763082,
+          "precision": 0.6076832151300237,
+          "contamination": 0.39231678486997634,
+          "dice": 0.7517898193760263,
+          "csf_coverage": 1.0,
+          "gm_coverage": 0.9785949705447279,
+          "wm_coverage": 0.9969084186832756,
+          "voxels": 499140,
+          "volume_mm3": 2055958.2679540173,
+          "fp": 195821,
+          "fn": 4466,
+          "interior_fp_gt5mm": 90642,
+          "boundary_fp_le5mm": 105179
+        },
+        "13_3": {
+          "coverage": 0.9979601200490207,
+          "precision": 0.5519784848424925,
+          "contamination": 0.44802151515750754,
+          "dice": 0.7108055935369735,
+          "csf_coverage": 1.0,
+          "gm_coverage": 0.9967343988698524,
+          "wm_coverage": 0.9998301228263443,
+          "voxels": 910242,
+          "volume_mm3": 2480053.88671875,
+          "fp": 407808,
+          "fn": 1027,
+          "interior_fp_gt5mm": 214433,
+          "boundary_fp_le5mm": 193375
+        },
+        "7_8": {
+          "coverage": 0.9786036349682334,
+          "precision": 0.4893109029408943,
+          "contamination": 0.5106890970591057,
+          "dice": 0.6524104992237506,
+          "csf_coverage": 1.0,
+          "gm_coverage": 0.9672759288953597,
+          "wm_coverage": 0.9977365362934698,
+          "voxels": 646266,
+          "volume_mm3": 2772885.8762020073,
+          "fp": 330041,
+          "fn": 6914,
+          "interior_fp_gt5mm": 195785,
+          "boundary_fp_le5mm": 134256
+        }
+      }
+    },
+    "M5": {
+      "eligible": true,
+      "reasons": [],
+      "worst_tissue_loss": 0.011896571797504252,
+      "mean_loss": {
+        "coverage": 0.0015187666446111192,
+        "csf_coverage": 0.0,
+        "gm_coverage": 0.003079965243151822,
+        "wm_coverage": -0.0010022901153261543
+      },
+      "mean": {
+        "coverage": 0.9776376190391535,
+        "precision": 0.5964280926486081,
+        "contamination": 0.4035719073513919,
+        "dice": 0.7383028791419454,
+        "csf_coverage": 1.0,
+        "gm_coverage": 0.9641999407422353,
+        "wm_coverage": 0.9991206180000108,
+        "voxels": 604856.5,
+        "volume_mm3": 2232296.1647657007,
+        "fp": 250636.0,
+        "fn": 7103.0,
+        "interior_fp_gt5mm": 108126.75,
+        "boundary_fp_le5mm": 142509.25
+      },
+      "subjects": {
+        "2_4": {
+          "coverage": 0.9472803939416357,
+          "precision": 0.6770840038622465,
+          "contamination": 0.32291599613775346,
+          "dice": 0.7897099970639063,
+          "csf_coverage": 1.0,
+          "gm_coverage": 0.9146177538341043,
+          "wm_coverage": 0.997838428865806,
+          "voxels": 434980,
+          "volume_mm3": 1866336.6143822344,
+          "fp": 140462,
+          "fn": 16391,
+          "interior_fp_gt5mm": 45607,
+          "boundary_fp_le5mm": 94855
+        },
+        "1_24": {
+          "coverage": 0.9871176308137174,
+          "precision": 0.6313943169939462,
+          "contamination": 0.36860568300605373,
+          "dice": 0.7701647963050747,
+          "csf_coverage": 1.0,
+          "gm_coverage": 0.9798666078426284,
+          "wm_coverage": 0.9992225848150927,
+          "voxels": 481189,
+          "volume_mm3": 1982018.0770896454,
+          "fp": 177369,
+          "fn": 3965,
+          "interior_fp_gt5mm": 62710,
+          "boundary_fp_le5mm": 114659
+        },
+        "13_3": {
+          "coverage": 0.998059432607491,
+          "precision": 0.5747627098093672,
+          "contamination": 0.42523729019063283,
+          "dice": 0.7294497306030963,
+          "csf_coverage": 1.0,
+          "gm_coverage": 0.9969380882763605,
+          "wm_coverage": 0.9997683493086513,
+          "voxels": 874246,
+          "volume_mm3": 2381978.84765625,
+          "fp": 371762,
+          "fn": 977,
+          "interior_fp_gt5mm": 163153,
+          "boundary_fp_le5mm": 208609
+        },
+        "7_8": {
+          "coverage": 0.9780930187937699,
+          "precision": 0.5024713399288725,
+          "contamination": 0.4975286600711275,
+          "dice": 0.6638869925957045,
+          "csf_coverage": 1.0,
+          "gm_coverage": 0.9653773130158481,
+          "wm_coverage": 0.9996531090104934,
+          "voxels": 629011,
+          "volume_mm3": 2698851.119934672,
+          "fp": 312951,
+          "fn": 7079,
+          "interior_fp_gt5mm": 161037,
+          "boundary_fp_le5mm": 151914
+        }
+      }
+    },
+    "M6": {
+      "eligible": false,
+      "reasons": [
+        "gm_coverage: mean loss exceeds limit"
+      ],
+      "worst_tissue_loss": 0.02619574305945116,
+      "mean_loss": {
+        "coverage": 0.005970243890835919,
+        "csf_coverage": 0.006522219765642268,
+        "gm_coverage": 0.010053649734787617,
+        "wm_coverage": -0.0008555929777611937
+      },
+      "mean": {
+        "coverage": 0.9731861417929287,
+        "precision": 0.6094849995469406,
+        "contamination": 0.3905150004530594,
+        "dice": 0.7471347766818853,
+        "csf_coverage": 0.9934777802343577,
+        "gm_coverage": 0.9572262562505995,
+        "wm_coverage": 0.9989739208624459,
+        "voxels": 588520.75,
+        "volume_mm3": 2171091.4360727547,
+        "fp": 235716.25,
+        "fn": 8519.0,
+        "interior_fp_gt5mm": 81648.0,
+        "boundary_fp_le5mm": 154068.25
+      },
+      "subjects": {
+        "2_4": {
+          "coverage": 0.9384675258676977,
+          "precision": 0.6875119286894111,
+          "contamination": 0.3124880713105889,
+          "dice": 0.7936233350469056,
+          "csf_coverage": 1.0,
+          "gm_coverage": 0.9003185825721574,
+          "wm_coverage": 0.9975188191261197,
+          "voxels": 424397,
+          "volume_mm3": 1820928.91658002,
+          "fp": 132619,
+          "fn": 19131,
+          "interior_fp_gt5mm": 32950,
+          "boundary_fp_le5mm": 99669
+        },
+        "1_24": {
+          "coverage": 0.9848140747599785,
+          "precision": 0.6425655049605699,
+          "contamination": 0.35743449503943014,
+          "dice": 0.77770123347509,
+          "csf_coverage": 1.0,
+          "gm_coverage": 0.9762437391326915,
+          "wm_coverage": 0.9991231479891162,
+          "voxels": 471720,
+          "volume_mm3": 1943015.2545563749,
+          "fp": 168609,
+          "fn": 4674,
+          "interior_fp_gt5mm": 46504,
+          "boundary_fp_le5mm": 122105
+        },
+        "13_3": {
+          "coverage": 0.9977634811832495,
+          "precision": 0.5891891384691533,
+          "contamination": 0.4108108615308467,
+          "dice": 0.7408808537750876,
+          "csf_coverage": 1.0,
+          "gm_coverage": 0.996478144455213,
+          "wm_coverage": 0.9997220191703816,
+          "voxels": 852587,
+          "volume_mm3": 2322966.533203125,
+          "fp": 350252,
+          "fn": 1126,
+          "interior_fp_gt5mm": 122117,
+          "boundary_fp_le5mm": 228135
+        },
+        "7_8": {
+          "coverage": 0.971699485360789,
+          "precision": 0.5186734260686281,
+          "contamination": 0.4813265739313719,
+          "dice": 0.676333684430458,
+          "csf_coverage": 0.9739111209374309,
+          "gm_coverage": 0.9558645588423362,
+          "wm_coverage": 0.9995316971641661,
+          "voxels": 605379,
+          "volume_mm3": 2597455.039951498,
+          "fp": 291385,
+          "fn": 9145,
+          "interior_fp_gt5mm": 125021,
+          "boundary_fp_le5mm": 166364
+        }
+      }
+    },
+    "M7": {
+      "eligible": true,
+      "reasons": [],
+      "worst_tissue_loss": 0.0018786846032535776,
+      "mean_loss": {
+        "coverage": 0.0005792235197547013,
+        "csf_coverage": 0.0002763652443068809,
+        "gm_coverage": 0.0009171742800491989,
+        "wm_coverage": 2.7465789582958866e-05
+      },
+      "mean": {
+        "coverage": 0.9785771621640098,
+        "precision": 0.5939324313275786,
+        "contamination": 0.4060675686724215,
+        "dice": 0.7369899222717329,
+        "csf_coverage": 0.9997236347556931,
+        "gm_coverage": 0.9663627317053378,
+        "wm_coverage": 0.9980908620951018,
+        "voxels": 606291.25,
+        "volume_mm3": 2239413.094731723,
+        "fp": 251791.0,
+        "fn": 6823.25,
+        "interior_fp_gt5mm": 116532.75,
+        "boundary_fp_le5mm": 135258.25
+      },
+      "subjects": {
+        "2_4": {
+          "coverage": 0.9533947232148313,
+          "precision": 0.672353176007331,
+          "contamination": 0.32764682399266903,
+          "dice": 0.7885822524498621,
+          "csf_coverage": 1.0,
+          "gm_coverage": 0.9246356410283549,
+          "wm_coverage": 0.9979057151267926,
+          "voxels": 440868,
+          "volume_mm3": 1891599.8218526528,
+          "fp": 144449,
+          "fn": 14490,
+          "interior_fp_gt5mm": 55318,
+          "boundary_fp_le5mm": 89131
+        },
+        "1_24": {
+          "coverage": 0.9852656887112757,
+          "precision": 0.6210766694315587,
+          "contamination": 0.3789233305684413,
+          "dice": 0.7618868161547642,
+          "csf_coverage": 1.0,
+          "gm_coverage": 0.9782368359587885,
+          "wm_coverage": 0.9969084186832756,
+          "voxels": 488265,
+          "volume_mm3": 2011164.1297082347,
+          "fp": 185015,
+          "fn": 4535,
+          "interior_fp_gt5mm": 75079,
+          "boundary_fp_le5mm": 109936
+        },
+        "13_3": {
+          "coverage": 0.9977873161972824,
+          "precision": 0.5767368222856986,
+          "contamination": 0.42326317771430144,
+          "dice": 0.7309645777994103,
+          "csf_coverage": 1.0,
+          "gm_coverage": 0.9964485766381392,
+          "wm_coverage": 0.9998301228263443,
+          "voxels": 871016,
+          "volume_mm3": 2373178.359375,
+          "fp": 368669,
+          "fn": 1114,
+          "interior_fp_gt5mm": 173302,
+          "boundary_fp_le5mm": 195367
+        },
+        "7_8": {
+          "coverage": 0.9778609205326501,
+          "precision": 0.5055630575857258,
+          "contamination": 0.4944369424142742,
+          "dice": 0.6665260426828947,
+          "csf_coverage": 0.9988945390227725,
+          "gm_coverage": 0.966129873196069,
+          "wm_coverage": 0.9977191917439945,
+          "voxels": 625016,
+          "volume_mm3": 2681710.0679910034,
+          "fp": 309031,
+          "fn": 7154,
+          "interior_fp_gt5mm": 162432,
+          "boundary_fp_le5mm": 146599
+        }
+      }
+    },
+    "M8": {
+      "eligible": false,
+      "reasons": [
+        "csf_coverage: mean loss exceeds limit",
+        "Individual tissue loss exceeds limit"
+      ],
+      "worst_tissue_loss": 0.128012381162945,
+      "mean_loss": {
+        "coverage": 0.003204463154163645,
+        "csf_coverage": 0.03200309529073625,
+        "gm_coverage": 0.005055291270300716,
+        "wm_coverage": -0.0009528026883343643
+      },
+      "mean": {
+        "coverage": 0.975951922529601,
+        "precision": 0.6091644684546156,
+        "contamination": 0.3908355315453845,
+        "dice": 0.7477506372542677,
+        "csf_coverage": 0.9679969047092638,
+        "gm_coverage": 0.9622246147150864,
+        "wm_coverage": 0.9990711305730191,
+        "voxels": 590039.5,
+        "volume_mm3": 2178148.147609149,
+        "fp": 236359.0,
+        "fn": 7643.0,
+        "interior_fp_gt5mm": 88082.25,
+        "boundary_fp_le5mm": 148276.75
+      },
+      "subjects": {
+        "2_4": {
+          "coverage": 0.9447941359047181,
+          "precision": 0.6895179747192001,
+          "contamination": 0.3104820252808,
+          "dice": 0.7972192519174297,
+          "csf_coverage": 1.0,
+          "gm_coverage": 0.9105799049544353,
+          "wm_coverage": 0.9977543210395727,
+          "voxels": 426015,
+          "volume_mm3": 1827871.1498828626,
+          "fp": 132270,
+          "fn": 17164,
+          "interior_fp_gt5mm": 37959,
+          "boundary_fp_le5mm": 94311
+        },
+        "1_24": {
+          "coverage": 0.9866335266500966,
+          "precision": 0.6384927860455923,
+          "contamination": 0.36150721395440766,
+          "dice": 0.7752731394667541,
+          "csf_coverage": 1.0,
+          "gm_coverage": 0.979108815820206,
+          "wm_coverage": 0.9991954656807355,
+          "voxels": 475606,
+          "volume_mm3": 1959021.6932895347,
+          "fp": 171935,
+          "fn": 4114,
+          "interior_fp_gt5mm": 53994,
+          "boundary_fp_le5mm": 117941
+        },
+        "13_3": {
+          "coverage": 0.9979541612955125,
+          "precision": 0.5905526804195205,
+          "contamination": 0.4094473195804796,
+          "dice": 0.7420106598377543,
+          "csf_coverage": 1.0,
+          "gm_coverage": 0.9967639666869261,
+          "wm_coverage": 0.9997683493086513,
+          "voxels": 850781,
+          "volume_mm3": 2318045.888671875,
+          "fp": 348350,
+          "fn": 1030,
+          "interior_fp_gt5mm": 129801,
+          "boundary_fp_le5mm": 218549
+        },
+        "7_8": {
+          "coverage": 0.9744258662680766,
+          "precision": 0.5180944326341492,
+          "contamination": 0.4819055673658508,
+          "dice": 0.6764994977951326,
+          "csf_coverage": 0.871987618837055,
+          "gm_coverage": 0.9624457713987782,
+          "wm_coverage": 0.9995663862631168,
+          "voxels": 607756,
+          "volume_mm3": 2607653.8585923244,
+          "fp": 292881,
+          "fn": 8264,
+          "interior_fp_gt5mm": 130575,
+          "boundary_fp_le5mm": 162306
+        }
+      }
+    },
+    "M9": {
+      "eligible": false,
+      "reasons": [
+        "csf_coverage: mean loss exceeds limit",
+        "gm_coverage: mean loss exceeds limit",
+        "Individual tissue loss exceeds limit"
+      ],
+      "worst_tissue_loss": 0.38271059031616184,
+      "mean_loss": {
+        "coverage": 0.009232517289930353,
+        "csf_coverage": 0.09764357156331308,
+        "gm_coverage": 0.013056836355988644,
+        "wm_coverage": -0.00047871952087363834
+      },
+      "mean": {
+        "coverage": 0.9699238683938342,
+        "precision": 0.6157225531292778,
+        "contamination": 0.38427744687072213,
+        "dice": 0.7508436004814438,
+        "csf_coverage": 0.902356428436687,
+        "gm_coverage": 0.9542230696293985,
+        "wm_coverage": 0.9985970474055583,
+        "voxels": 580619.25,
+        "volume_mm3": 2141718.918473067,
+        "fp": 228856.0,
+        "fn": 9560.25,
+        "interior_fp_gt5mm": 69159.75,
+        "boundary_fp_le5mm": 159696.25
+      },
+      "subjects": {
+        "2_4": {
+          "coverage": 0.9351932559044608,
+          "precision": 0.6963810983641894,
+          "contamination": 0.3036189016358106,
+          "dice": 0.7983098104302488,
+          "csf_coverage": 0.9921363040629095,
+          "gm_coverage": 0.8951376467226215,
+          "wm_coverage": 0.9973926573867699,
+          "voxels": 417530,
+          "volume_mm3": 1791465.1859924924,
+          "fp": 126770,
+          "fn": 20149,
+          "interior_fp_gt5mm": 28263,
+          "boundary_fp_le5mm": 98507
+        },
+        "1_24": {
+          "coverage": 0.9832870347807723,
+          "precision": 0.6468166867211094,
+          "contamination": 0.3531833132788907,
+          "dice": 0.7803263725411833,
+          "csf_coverage": 1.0,
+          "gm_coverage": 0.9739651727091064,
+          "wm_coverage": 0.9988429169340914,
+          "voxels": 467893,
+          "volume_mm3": 1927251.8368950775,
+          "fp": 165252,
+          "fn": 5144,
+          "interior_fp_gt5mm": 38956,
+          "boundary_fp_le5mm": 126296
+        },
+        "13_3": {
+          "coverage": 0.9976979348946592,
+          "precision": 0.5969580574161315,
+          "contamination": 0.40304194258386855,
+          "dice": 0.7469746753840628,
+          "csf_coverage": 1.0,
+          "gm_coverage": 0.9963861556909834,
+          "wm_coverage": 0.9996962802046763,
+          "voxels": 841436,
+          "volume_mm3": 2292584.4140625,
+          "fp": 339134,
+          "fn": 1159,
+          "interior_fp_gt5mm": 99529,
+          "boundary_fp_le5mm": 239605
+        },
+        "7_8": {
+          "coverage": 0.9635172479954447,
+          "precision": 0.5227343700156812,
+          "contamination": 0.4772656299843188,
+          "dice": 0.6777635435702802,
+          "csf_coverage": 0.6172894096838382,
+          "gm_coverage": 0.9514033033948825,
+          "wm_coverage": 0.9984563350966958,
+          "voxels": 595618,
+          "volume_mm3": 2555574.236942199,
+          "fp": 284268,
+          "fn": 11789,
+          "interior_fp_gt5mm": 109891,
+          "boundary_fp_le5mm": 174377
+        }
+      }
+    }
+  },
+  "train": [
+    "110_3",
+    "6_10",
+    "191_3",
+    "11_3",
+    "202_3",
+    "15_3",
+    "111_2",
+    "5_8",
+    "100_23",
+    "112_2",
+    "16_3",
+    "205_3"
+  ],
+  "outer": {
+    "fold": 3,
+    "train": [
+      "100_23",
+      "110_3",
+      "111_2",
+      "112_2",
+      "11_3",
+      "13_3",
+      "15_3",
+      "16_3",
+      "191_3",
+      "1_24",
+      "202_3",
+      "205_3",
+      "2_4",
+      "5_8",
+      "6_10",
+      "7_8"
+    ],
+    "test": [
+      "12_3",
+      "17_3",
+      "4_8",
+      "8_4"
+    ]
+  }
+}

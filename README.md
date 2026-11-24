@@ -119,3 +119,11 @@ frozen V4 gate. Both equal the matched historical baselines.
 See [V5 results and reproduction](reports/V5_RESULTS.md) and the
 [mask audit](reports/V5_MASK_AUDIT.md).
 
+# V5.1 decoupled mask refinement
+
+The 20-subject mask study selected 2 mm closing with slice filling (M5) in
+four folds and 2 mm closing without slice filling (M8) in one fold. Only
+the fixed runtime benchmark has run downstream. Full downstream evaluation
+is pending approval. See [V5.1 results](reports/V5_1_RESULTS.md) and
+[reproduction commands](reports/V5_1_METHODOLOGY.md).
+

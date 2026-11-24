@@ -1,0 +1,22 @@
+{
+  "subjects": 20,
+  "candidate_rows": 120,
+  "historical_m0_equal": true,
+  "selection": {
+    "0": "M5",
+    "1": "M5",
+    "2": "M8",
+    "3": "M5",
+    "4": "M5"
+  },
+  "mask_seconds": 157.36383990000468,
+  "tests": {
+    "passed": 57,
+    "failed": 0,
+    "command": "python -m pytest -q -p no:cacheprovider"
+  },
+  "benchmark_fold": 0,
+  "benchmark_rows": 16,
+  "formal_downstream": "pending approval",
+  "benchmark_peak_working_set_sample_bytes": 1101791232
+}

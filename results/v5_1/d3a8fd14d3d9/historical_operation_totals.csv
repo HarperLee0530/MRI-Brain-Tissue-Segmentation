@@ -1,0 +1,8 @@
+operation,added_Other,added_CSF,added_GM,added_WM,removed_Other,removed_CSF,removed_GM,removed_WM
+otsu,9484793,69131,4649638,2811510,0,0,0,0
+erosion,0,0,0,0,7145361,51112,1553138,212043
+largest_component,0,0,0,0,871501,2,428,272
+dilation,2179007,46787,1477188,208494,0,0,0,0
+closing,392382,34022,63242,2466,20350,0,3392,510
+slice_fill,295397,19941,5888,1131,0,0,0,0
+volume_fill,0,0,0,0,0,0,0,0
